@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-11-23T09:18:27.642342Z",
+  "generated_at": "2026-11-30T09:18:34.529378Z",
   "facility": {
     "id": "olds-sportsplex",
     "name": "Olds Sportsplex",
@@ -278,10 +278,10 @@
         },
         {
           "type": "practice",
-          "start": "2026-11-27T14:45:00-07:00",
-          "end": "2026-11-27T15:45:00-07:00",
-          "label": "U15 Female Longhorns",
-          "notes": "Longhorns - U15 Female Longhorns"
+          "start": "2026-11-27T13:45:00-07:00",
+          "end": "2026-11-27T14:45:00-07:00",
+          "label": "2018 Longhorns",
+          "notes": "Longhorns - 2018 Longhorns"
         },
         {
           "type": "practice",
@@ -308,8 +308,8 @@
           "type": "game",
           "start": "2026-11-28T08:00:00-07:00",
           "end": "2026-11-28T09:15:00-07:00",
-          "label": "U7 Red vs Cremona Blue U7 Yellow vs Cremona Black",
-          "notes": "OMHA November 2026 - U7 Red vs Cremona Blue U7 Yellow vs Cremona Black"
+          "label": "U7 Red vs Cremona Blue",
+          "notes": "OMHA November 2026 - U7 Red vs Cremona Blue"
         },
         {
           "type": "game",
@@ -322,8 +322,8 @@
           "type": "game",
           "start": "2026-11-28T11:45:00-07:00",
           "end": "2026-11-28T13:00:00-07:00",
-          "label": "U9A vs Sundre U9B vs Blndman Valley",
-          "notes": "OMHA November 2026 - U9A vs Sundre U9B vs Blndman Valley"
+          "label": "U9A vs Sundre, U9B vs Blndman Valley",
+          "notes": "OMHA November 2026 - U9A vs Sundre, U9B vs Blndman Valley"
         },
         {
           "type": "game",
@@ -480,9 +480,9 @@
         {
           "type": "practice",
           "start": "2026-11-24T20:30:00-07:00",
-          "end": "2026-11-24T21:30:00-07:00",
-          "label": "U15C",
-          "notes": "OMHA November 2026 - U15C"
+          "end": "2026-11-24T22:00:00-07:00",
+          "label": "8:30-9:00 U15C 9:00-9:30 U15C/U15AF 9:30-10:00 U15A fem",
+          "notes": "OMHA November 2026 - 8:30-9:00 U15C 9:00-9:30 U15C/U15AF 9:30-10:00 U15A fem"
         },
         {
           "type": "practice",
