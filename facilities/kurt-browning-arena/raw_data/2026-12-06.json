@@ -4,7 +4,7 @@
   "source_url": "https://app.univerusrec.com/carolinehubpub/calendars/index.asp",
   "week_start": "2026-12-06",
   "week_end": "2026-12-12",
-  "last_updated": "2026-11-23T02:18:14.584728-07:00",
+  "last_updated": "2026-11-30T02:18:19.031756-07:00",
   "slots": [
     {
       "start": "2026-12-06T08:00:00-07:00",
@@ -252,6 +252,13 @@
       "notes": "Recovery Alberta Meeting"
     },
     {
+      "start": "2026-12-10T12:00:00-07:00",
+      "end": "2026-12-10T23:00:00-07:00",
+      "type": "other",
+      "label": "Christmas Party - Ag Society Christmas Party",
+      "notes": "Christmas Party - Ag Society Christmas Party"
+    },
+    {
       "start": "2026-12-10T15:30:00-07:00",
       "end": "2026-12-10T16:00:00-07:00",
       "type": "rental",
@@ -306,6 +313,13 @@
       "type": "other",
       "label": "Skills and Drills - Skills and Drills",
       "notes": "Skills and Drills - Skills and Drills"
+    },
+    {
+      "start": "2026-12-11T08:00:00-07:00",
+      "end": "2026-12-11T16:00:00-07:00",
+      "type": "other",
+      "label": "PD Day Out of School Care",
+      "notes": "PD Day Out of School Care"
     },
     {
       "start": "2026-12-11T12:00:00-07:00",
