@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-11-30T09:19:14.570262Z",
+  "facility": {
+    "id": "cremona-ag-society",
+    "name": "Cremona Ag Society"
+  },
+  "week": {
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-19"
+  },
+  "slots": []
+}

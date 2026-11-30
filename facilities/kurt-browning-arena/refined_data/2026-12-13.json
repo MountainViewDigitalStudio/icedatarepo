@@ -1,0 +1,420 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-11-30T09:19:14.565067Z",
+  "facility": {
+    "id": "kurt-browning-arena",
+    "name": "Kurt Browning Arena",
+    "source_url": "https://app.univerusrec.com/carolinehubpub/calendars/index.asp"
+  },
+  "week": {
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-19"
+  },
+  "slots": [
+    {
+      "start": "2026-12-13T09:00:00-07:00",
+      "end": "2026-12-13T11:00:00-07:00",
+      "type": "games",
+      "label": "U18 Games & Tournaments - 5th Place Vs 6th Place",
+      "notes": "U18 Games & Tournaments - 5th Place Vs 6th Place",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-13T11:00:00-07:00",
+      "end": "2026-12-13T11:15:00-07:00",
+      "type": "games",
+      "label": "Maintenance",
+      "notes": "U18 Games & Tournaments - Flood",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-13T11:15:00-07:00",
+      "end": "2026-12-13T13:15:00-07:00",
+      "type": "games",
+      "label": "U18 Games & Tournaments - 3rd Place Vs 4th Place",
+      "notes": "U18 Games & Tournaments - 3rd Place Vs 4th Place",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-13T13:15:00-07:00",
+      "end": "2026-12-13T13:30:00-07:00",
+      "type": "games",
+      "label": "Maintenance",
+      "notes": "U18 Games & Tournaments - Flood",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-13T13:30:00-07:00",
+      "end": "2026-12-13T15:30:00-07:00",
+      "type": "games",
+      "label": "U18 Games & Tournaments - 1st Place Vs 2nd Place",
+      "notes": "U18 Games & Tournaments - 1st Place Vs 2nd Place",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-13T15:30:00-07:00",
+      "end": "2026-12-13T15:35:00-07:00",
+      "type": "games",
+      "label": "Maintenance",
+      "notes": "U18 Games & Tournaments - Flood",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-13T18:00:00-07:00",
+      "end": "2026-12-13T19:00:00-07:00",
+      "type": "public",
+      "label": "Public Skating",
+      "notes": "Public Skating",
+      "color": "#10B981",
+      "type_display": "Public / Family"
+    },
+    {
+      "start": "2026-12-13T19:15:00-07:00",
+      "end": "2026-12-13T20:15:00-07:00",
+      "type": "games",
+      "label": "GMen Adult League",
+      "notes": "GMen Adult League",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-13T20:30:00-07:00",
+      "end": "2026-12-13T22:00:00-07:00",
+      "type": "games",
+      "label": "Stray Cats Adult League",
+      "notes": "Stray Cats Adult League",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-14T15:30:00-07:00",
+      "end": "2026-12-14T21:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - Viewing Area",
+      "notes": "Minor Hockey Practices - Viewing Area",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-14T15:45:00-07:00",
+      "end": "2026-12-14T16:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U5/U7 Practice",
+      "notes": "Minor Hockey Practices - U5/U7 Practice",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-14T16:45:00-07:00",
+      "end": "2026-12-14T17:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U9 Practice",
+      "notes": "Minor Hockey Practices - U9 Practice",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-14T17:00:00-07:00",
+      "end": "2026-12-14T20:00:00-07:00",
+      "type": "other",
+      "label": "Monthly Meeting Ag Board 2026 - Ag Society Meeting",
+      "notes": "Monthly Meeting Ag Board 2026 - Ag Society Meeting",
+      "color": "#64748B",
+      "type_display": "Other"
+    },
+    {
+      "start": "2026-12-14T17:45:00-07:00",
+      "end": "2026-12-14T18:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-14T18:00:00-07:00",
+      "end": "2026-12-14T19:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U11A Practices",
+      "notes": "Minor Hockey Practices - U11A Practices",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-14T19:00:00-07:00",
+      "end": "2026-12-14T19:15:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-14T19:15:00-07:00",
+      "end": "2026-12-14T20:15:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U13A Practices",
+      "notes": "Minor Hockey Practices - U13A Practices",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-14T20:15:00-07:00",
+      "end": "2026-12-14T20:30:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-14T20:30:00-07:00",
+      "end": "2026-12-14T21:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U18 Practice",
+      "notes": "Minor Hockey Practices - U18 Practice",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-14T21:45:00-07:00",
+      "end": "2026-12-14T22:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-15T12:00:00-07:00",
+      "end": "2026-12-15T21:00:00-07:00",
+      "type": "other",
+      "label": "ASP Open House",
+      "notes": "ASP Open House",
+      "color": "#64748B",
+      "type_display": "Other"
+    },
+    {
+      "start": "2026-12-15T15:30:00-07:00",
+      "end": "2026-12-15T16:00:00-07:00",
+      "type": "rentals",
+      "label": "Ice Rental",
+      "notes": "Caroline Skate Club - Pre Skate",
+      "color": "#F97316",
+      "type_display": "Rentals"
+    },
+    {
+      "start": "2026-12-15T16:15:00-07:00",
+      "end": "2026-12-15T17:15:00-07:00",
+      "type": "skating_club",
+      "label": "Ice Rental",
+      "notes": "Caroline Skate Club - Learn to Skate",
+      "color": "#06B6D4",
+      "type_display": "Skating Club / Programs"
+    },
+    {
+      "start": "2026-12-15T17:15:00-07:00",
+      "end": "2026-12-15T17:30:00-07:00",
+      "type": "rentals",
+      "label": "Ice Rental",
+      "notes": "Caroline Skate Club - FLOOD",
+      "color": "#F97316",
+      "type_display": "Rentals"
+    },
+    {
+      "start": "2026-12-15T17:30:00-07:00",
+      "end": "2026-12-15T18:45:00-07:00",
+      "type": "rentals",
+      "label": "Ice Rental",
+      "notes": "Caroline Skate Club - Preliminary Fun Skate",
+      "color": "#F97316",
+      "type_display": "Rentals"
+    },
+    {
+      "start": "2026-12-15T18:45:00-07:00",
+      "end": "2026-12-15T19:00:00-07:00",
+      "type": "rentals",
+      "label": "Ice Rental",
+      "notes": "Caroline Skate Club - FLOOD",
+      "color": "#F97316",
+      "type_display": "Rentals"
+    },
+    {
+      "start": "2026-12-15T19:00:00-07:00",
+      "end": "2026-12-15T20:30:00-07:00",
+      "type": "rentals",
+      "label": "Ice Rental",
+      "notes": "Caroline Skate Club - Junior Fun Skate",
+      "color": "#F97316",
+      "type_display": "Rentals"
+    },
+    {
+      "start": "2026-12-15T20:45:00-07:00",
+      "end": "2026-12-15T21:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U15 Practice",
+      "notes": "Minor Hockey Practices - U15 Practice",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-15T21:45:00-07:00",
+      "end": "2026-12-15T22:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-16T15:30:00-07:00",
+      "end": "2026-12-16T21:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - Viewing Area",
+      "notes": "Minor Hockey Practices - Viewing Area",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-16T15:45:00-07:00",
+      "end": "2026-12-16T16:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U5/U7 Practice",
+      "notes": "Minor Hockey Practices - U5/U7 Practice",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-16T16:45:00-07:00",
+      "end": "2026-12-16T17:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U9 Practice",
+      "notes": "Minor Hockey Practices - U9 Practice",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-16T17:45:00-07:00",
+      "end": "2026-12-16T18:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U11B Practice",
+      "notes": "Minor Hockey Practices - U11B Practice",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-16T18:45:00-07:00",
+      "end": "2026-12-16T19:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-16T19:00:00-07:00",
+      "end": "2026-12-16T20:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U13B Practices",
+      "notes": "Minor Hockey Practices - U13B Practices",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-16T20:00:00-07:00",
+      "end": "2026-12-16T20:15:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-16T20:15:00-07:00",
+      "end": "2026-12-16T21:30:00-07:00",
+      "type": "games",
+      "label": "Good Timers Adult League",
+      "notes": "Good Timers Adult League",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-17T15:00:00-07:00",
+      "end": "2026-12-17T21:00:00-07:00",
+      "type": "other",
+      "label": "Data Centre Information session",
+      "notes": "Data Centre Information session",
+      "color": "#64748B",
+      "type_display": "Other"
+    },
+    {
+      "start": "2026-12-17T15:00:00-07:00",
+      "end": "2026-12-17T21:00:00-07:00",
+      "type": "other",
+      "label": "Data Centre Information session",
+      "notes": "Data Centre Information session",
+      "color": "#64748B",
+      "type_display": "Other"
+    },
+    {
+      "start": "2026-12-17T21:15:00-07:00",
+      "end": "2026-12-17T22:45:00-07:00",
+      "type": "games",
+      "label": "Men's Rec League Wranglers Jr",
+      "notes": "Men's Rec League Wranglers Jr",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-18T07:00:00-07:00",
+      "end": "2026-12-18T08:00:00-07:00",
+      "type": "practice",
+      "label": "Skills and Drills - Skills and Drills",
+      "notes": "Skills and Drills - Skills and Drills",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-18T17:00:00-07:00",
+      "end": "2026-12-18T18:00:00-07:00",
+      "type": "shinny",
+      "label": "Sticks & Pucks",
+      "notes": "Sticks & Pucks",
+      "color": "#3B82F6",
+      "type_display": "Shinny / Stick & Puck"
+    },
+    {
+      "start": "2026-12-18T18:15:00-07:00",
+      "end": "2026-12-18T21:00:00-07:00",
+      "type": "other",
+      "label": "Hockey - Weekend  Unassigned - CAHL",
+      "notes": "Weekend Hockey - Unassigned - CAHL",
+      "color": "#64748B",
+      "type_display": "Other"
+    },
+    {
+      "start": "2026-12-18T21:00:00-07:00",
+      "end": "2026-12-18T22:15:00-07:00",
+      "type": "games",
+      "label": "Red Rocket's Adult League",
+      "notes": "Red Rocket's Adult League",
+      "color": "#EF4444",
+      "type_display": "Games"
+    },
+    {
+      "start": "2026-12-19T08:00:00-07:00",
+      "end": "2026-12-19T21:00:00-07:00",
+      "type": "other",
+      "label": "Hockey - Weekend  Unassigned - CAHL",
+      "notes": "Weekend Hockey - Unassigned - CAHL",
+      "color": "#64748B",
+      "type_display": "Other"
+    }
+  ]
+}
