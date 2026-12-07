@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-11-30T09:18:34.529378Z",
+  "generated_at": "2026-12-07T09:17:49.212835Z",
   "facility": {
     "id": "olds-sportsplex",
     "name": "Olds Sportsplex",
@@ -140,8 +140,8 @@
           "type": "practice",
           "start": "2026-11-30T21:45:00-07:00",
           "end": "2026-11-30T23:00:00-07:00",
-          "label": "Berreth Hockey",
-          "notes": "Berreth Hockey"
+          "label": "Berreth Hockey Nov, Dec 2026 PD",
+          "notes": "Berreth Hockey Nov, Dec 2026 PD"
         },
         {
           "type": "practice",
@@ -191,6 +191,13 @@
           "end": "2026-12-01T21:30:00-07:00",
           "label": "Grizzlys vs Camrose",
           "notes": "Grizzlys Nov 2026- March 2027 - Grizzlys vs Camrose"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-01T21:45:00-07:00",
+          "end": "2026-12-01T23:00:00-07:00",
+          "label": "Gosling PD",
+          "notes": "Gosling PD"
         },
         {
           "type": "practice",
@@ -371,15 +378,15 @@
           "type": "practice",
           "start": "2026-12-04T17:30:00-07:00",
           "end": "2026-12-04T19:30:00-07:00",
-          "label": "U11",
-          "notes": "OMHA Dec 2026 - U11"
+          "label": "U11B, EWAA",
+          "notes": "OMHA Dec 2026 - U11B, EWAA"
         },
         {
-          "type": "practice",
+          "type": "game",
           "start": "2026-12-04T19:45:00-07:00",
-          "end": "2026-12-04T21:45:00-07:00",
-          "label": "U15",
-          "notes": "OMHA Dec 2026 - U15"
+          "end": "2026-12-04T22:00:00-07:00",
+          "label": "U18A vs Stettler",
+          "notes": "OMHA Dec 2026 - U18A vs Stettler"
         },
         {
           "type": "game",
@@ -389,11 +396,11 @@
           "notes": "OMHA Dec 2026 - U11 fem vs Wheatland"
         },
         {
-          "type": "practice",
+          "type": "game",
           "start": "2026-12-05T10:45:00-07:00",
           "end": "2026-12-05T12:00:00-07:00",
-          "label": "U9",
-          "notes": "OMHA Dec 2026 - U9"
+          "label": "U9A vs Strathmore U9 fem vs Sylvan Lake",
+          "notes": "OMHA Dec 2026 - U9A vs Strathmore U9 fem vs Sylvan Lake"
         },
         {
           "type": "game",
@@ -403,18 +410,18 @@
           "notes": "OMHA Dec 2026 - U15B fem vs 3 C's"
         },
         {
-          "type": "practice",
+          "type": "game",
           "start": "2026-12-05T14:30:00-07:00",
           "end": "2026-12-05T16:45:00-07:00",
-          "label": "U18",
-          "notes": "OMHA Dec 2026 - U18"
+          "label": "U18B vs Renegades",
+          "notes": "OMHA Dec 2026 - U18B vs Renegades"
         },
         {
-          "type": "practice",
+          "type": "game",
           "start": "2026-12-05T17:00:00-07:00",
           "end": "2026-12-05T19:15:00-07:00",
-          "label": "U18",
-          "notes": "OMHA Dec 2026 - U18"
+          "label": "U18A vs Blackfalds",
+          "notes": "OMHA Dec 2026 - U18A vs Blackfalds"
         },
         {
           "type": "game",
@@ -745,13 +752,6 @@
         },
         {
           "type": "practice",
-          "start": "2026-12-04T14:15:00-07:00",
-          "end": "2026-12-04T15:00:00-07:00",
-          "label": "OHS",
-          "notes": "Olds High School - OHS"
-        },
-        {
-          "type": "practice",
           "start": "2026-12-04T16:00:00-07:00",
           "end": "2026-12-04T17:30:00-07:00",
           "label": "4:00-4:45 U7 Red U7 Yellow 4:45-5:30 U7 Black",
@@ -761,22 +761,22 @@
           "type": "practice",
           "start": "2026-12-04T17:45:00-07:00",
           "end": "2026-12-04T19:45:00-07:00",
-          "label": "U11",
-          "notes": "OMHA Dec 2026 - U11"
+          "label": "OMHA",
+          "notes": "OMHA Dec 2026 - OMHA"
         },
         {
           "type": "practice",
           "start": "2026-12-04T20:00:00-07:00",
-          "end": "2026-12-04T22:15:00-07:00",
-          "label": "U18",
-          "notes": "OMHA Dec 2026 - U18"
+          "end": "2026-12-04T22:00:00-07:00",
+          "label": "OMHA",
+          "notes": "OMHA Dec 2026 - OMHA"
         },
         {
-          "type": "practice",
+          "type": "game",
           "start": "2026-12-05T08:15:00-07:00",
           "end": "2026-12-05T10:15:00-07:00",
-          "label": "U11",
-          "notes": "OMHA Dec 2026 - U11"
+          "label": "U11B vs Cochrane",
+          "notes": "OMHA Dec 2026 - U11B vs Cochrane"
         },
         {
           "type": "game",
@@ -793,25 +793,25 @@
           "notes": "OMHA Dec 2026 - U18 fem vs Stettler"
         },
         {
-          "type": "practice",
+          "type": "game",
           "start": "2026-12-05T15:15:00-07:00",
           "end": "2026-12-05T17:15:00-07:00",
-          "label": "U13",
-          "notes": "OMHA Dec 2026 - U13"
+          "label": "U13A vs Red Deer",
+          "notes": "OMHA Dec 2026 - U13A vs Red Deer"
         },
         {
-          "type": "practice",
+          "type": "game",
           "start": "2026-12-05T17:30:00-07:00",
           "end": "2026-12-05T19:30:00-07:00",
-          "label": "U13",
-          "notes": "OMHA Dec 2026 - U13"
+          "label": "U11C vs Wetaskiwin",
+          "notes": "OMHA Dec 2026 - U11C vs Wetaskiwin"
         },
         {
-          "type": "practice",
+          "type": "game",
           "start": "2026-12-05T19:45:00-07:00",
           "end": "2026-12-05T21:45:00-07:00",
-          "label": "U15",
-          "notes": "OMHA Dec 2026 - U15"
+          "label": "U15C vs Blackfalds",
+          "notes": "OMHA Dec 2026 - U15C vs Blackfalds"
         }
       ]
     }

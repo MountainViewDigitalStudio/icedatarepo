@@ -1,0 +1,259 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-07T09:17:49.212835Z",
+  "facility": {
+    "id": "olds-sportsplex",
+    "name": "Olds Sportsplex",
+    "city": "Olds",
+    "address": "5133 52 St, Olds, AB",
+    "source_url": "https://app.univerusrec.com/oldsrecreationpub/calendars/facilities/index.asp"
+  },
+  "week": {
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-26",
+    "sunday": "2026-12-20"
+  },
+  "ice_surfaces": {
+    "main": {
+      "name": "Main Ice Surface",
+      "slots": [
+        {
+          "type": "game",
+          "start": "2026-12-20T08:45:00-07:00",
+          "end": "2026-12-20T10:45:00-07:00",
+          "label": "U11B vs Cochrane",
+          "notes": "OMHA Dec 2026 - U11B vs Cochrane"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-20T11:00:00-07:00",
+          "end": "2026-12-20T13:00:00-07:00",
+          "label": "U15B vs Red  Deer",
+          "notes": "OMHA Dec 2026 - U15B vs Red  Deer"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-20T13:15:00-07:00",
+          "end": "2026-12-20T14:30:00-07:00",
+          "label": "U9A vs Crossfield U9 fem vs Carstairs",
+          "notes": "OMHA Dec 2026 - U9A vs Crossfield U9 fem vs Carstairs"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-20T14:45:00-07:00",
+          "end": "2026-12-20T16:45:00-07:00",
+          "label": "U15A fem vs Okotoks",
+          "notes": "OMHA Dec 2026 - U15A fem vs Okotoks"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-20T17:00:00-07:00",
+          "end": "2026-12-20T19:15:00-07:00",
+          "label": "U18A vs Stettler",
+          "notes": "OMHA Dec 2026 - U18A vs Stettler"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-20T19:45:00-07:00",
+          "end": "2026-12-20T21:15:00-07:00",
+          "label": "Hawks vs Stingers",
+          "notes": "Hawks Games OCT NOV DEC 2026 inv - Hawks vs Stingers"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-21T11:00:00-07:00",
+          "end": "2026-12-21T11:45:00-07:00",
+          "label": "Grizzlys Nov 2026- March 2027",
+          "notes": "Grizzlys Nov 2026- March 2027 - Practice"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-21T12:00:00-07:00",
+          "end": "2026-12-21T12:45:00-07:00",
+          "label": "Grizzlys Nov 2026- March 2027",
+          "notes": "Grizzlys Nov 2026- March 2027 - Practice"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-21T17:00:00-07:00",
+          "end": "2026-12-21T18:00:00-07:00",
+          "label": "U9",
+          "notes": "OMHA Dec 2026 - U9"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-21T18:15:00-07:00",
+          "end": "2026-12-21T19:15:00-07:00",
+          "label": "U15 B Female",
+          "notes": "OMHA Dec 2026 - U15 B Female"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-21T19:30:00-07:00",
+          "end": "2026-12-21T20:30:00-07:00",
+          "label": "U15C",
+          "notes": "OMHA Dec 2026 - U15C"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-22T11:00:00-07:00",
+          "end": "2026-12-22T12:00:00-07:00",
+          "label": "Pre-Game Skate",
+          "notes": "Grizzlys Nov 2026- March 2027 - Pre-Game Skate"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-22T13:15:00-07:00",
+          "end": "2026-12-22T14:15:00-07:00",
+          "label": "U9 B",
+          "notes": "OMHA Dec 2026 - U9 B"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-22T14:30:00-07:00",
+          "end": "2026-12-22T15:30:00-07:00",
+          "label": "U13C",
+          "notes": "OMHA Dec 2026 - U13C"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-22T17:00:00-07:00",
+          "end": "2026-12-22T18:00:00-07:00",
+          "label": "U15C",
+          "notes": "OMHA Dec 2026 - U15C"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-22T18:30:00-07:00",
+          "end": "2026-12-22T21:30:00-07:00",
+          "label": "Grizzlys vs Calgary",
+          "notes": "Grizzlys Nov 2026- March 2027 - Grizzlys vs Calgary"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-23T08:00:00-07:00",
+          "end": "2026-12-23T21:00:00-07:00",
+          "label": "Backpack Program",
+          "notes": "Backpack Program"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-24T08:00:00-07:00",
+          "end": "2026-12-24T21:00:00-07:00",
+          "label": "Backpack Program",
+          "notes": "Backpack Program"
+        }
+      ]
+    },
+    "auxiliary": {
+      "name": "Auxiliary Ice Surface",
+      "slots": [
+        {
+          "type": "practice",
+          "start": "2026-12-20T08:45:00-07:00",
+          "end": "2026-12-20T09:30:00-07:00",
+          "label": "Pre Hockey",
+          "notes": "OMHA Dec 2026 - Pre Hockey"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-20T09:45:00-07:00",
+          "end": "2026-12-20T11:45:00-07:00",
+          "label": "U13A fem vs Cranbrook",
+          "notes": "OMHA Dec 2026 - U13A fem vs Cranbrook"
+        },
+        {
+          "type": "public_skate",
+          "start": "2026-12-20T12:00:00-07:00",
+          "end": "2026-12-20T13:15:00-07:00",
+          "label": "Grizzlys Skate with Santa",
+          "notes": "Public Skating - Grizzlys Skate with Santa"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-20T13:30:00-07:00",
+          "end": "2026-12-20T15:30:00-07:00",
+          "label": "U13A vs Sylvan Lake",
+          "notes": "OMHA Dec 2026 - U13A vs Sylvan Lake"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-20T15:45:00-07:00",
+          "end": "2026-12-20T17:45:00-07:00",
+          "label": "U15C vs Strathmore",
+          "notes": "OMHA Dec 2026 - U15C vs Strathmore"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-20T18:00:00-07:00",
+          "end": "2026-12-20T19:30:00-07:00",
+          "label": "Wilde Oct,Nov,Dec  2026 inv",
+          "notes": "Wilde Oct,Nov,Dec  2026 inv"
+        },
+        {
+          "type": "game",
+          "start": "2026-12-20T20:00:00-07:00",
+          "end": "2026-12-20T21:30:00-07:00",
+          "label": "Panthers vs. Bowden Barons",
+          "notes": "Panthers Games Oct Nov Dec 2026 inv - Panthers vs. Bowden Barons"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-21T12:00:00-07:00",
+          "end": "2026-12-21T13:00:00-07:00",
+          "label": "Sticks and Pucks 2026/2027",
+          "notes": "Sticks and Pucks 2026/2027"
+        },
+        {
+          "type": "public_skate",
+          "start": "2026-12-22T12:00:00-07:00",
+          "end": "2026-12-22T13:00:00-07:00",
+          "label": "Public Skating",
+          "notes": "Public Skating"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-22T16:45:00-07:00",
+          "end": "2026-12-22T17:45:00-07:00",
+          "label": "U7 Yellow",
+          "notes": "OMHA Dec 2026 - U7 Yellow"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-22T18:00:00-07:00",
+          "end": "2026-12-22T19:00:00-07:00",
+          "label": "U15B Female",
+          "notes": "OMHA Dec 2026 - U15B Female"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-22T19:15:00-07:00",
+          "end": "2026-12-22T20:15:00-07:00",
+          "label": "U18AA",
+          "notes": "OMHA Dec 2026 - U18AA"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-22T20:30:00-07:00",
+          "end": "2026-12-22T21:30:00-07:00",
+          "label": "U18B",
+          "notes": "OMHA Dec 2026 - U18B"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-23T12:00:00-07:00",
+          "end": "2026-12-23T13:00:00-07:00",
+          "label": "Sticks and Pucks 2026/2027",
+          "notes": "Sticks and Pucks 2026/2027"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-24T10:45:00-07:00",
+          "end": "2026-12-24T11:45:00-07:00",
+          "label": "Sticks and Pucks 2026/2027",
+          "notes": "Sticks and Pucks 2026/2027"
+        }
+      ]
+    }
+  }
+}
