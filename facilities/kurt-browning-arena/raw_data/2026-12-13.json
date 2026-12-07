@@ -4,7 +4,7 @@
   "source_url": "https://app.univerusrec.com/carolinehubpub/calendars/index.asp",
   "week_start": "2026-12-13",
   "week_end": "2026-12-19",
-  "last_updated": "2026-11-30T02:18:19.197768-07:00",
+  "last_updated": "2026-12-07T02:17:40.971553-07:00",
   "slots": [
     {
       "start": "2026-12-13T09:00:00-07:00",
@@ -210,6 +210,13 @@
       "notes": "Minor Hockey Practices - FLOOD"
     },
     {
+      "start": "2026-12-16T15:00:00-07:00",
+      "end": "2026-12-16T21:00:00-07:00",
+      "type": "other",
+      "label": "Data Centre Information session",
+      "notes": "Data Centre Information session"
+    },
+    {
       "start": "2026-12-16T15:30:00-07:00",
       "end": "2026-12-16T21:00:00-07:00",
       "type": "practice",
@@ -264,20 +271,6 @@
       "type": "other",
       "label": "Good Timers Adult League",
       "notes": "Good Timers Adult League"
-    },
-    {
-      "start": "2026-12-17T15:00:00-07:00",
-      "end": "2026-12-17T21:00:00-07:00",
-      "type": "other",
-      "label": "Data Centre Information session",
-      "notes": "Data Centre Information session"
-    },
-    {
-      "start": "2026-12-17T15:00:00-07:00",
-      "end": "2026-12-17T21:00:00-07:00",
-      "type": "other",
-      "label": "Data Centre Information session",
-      "notes": "Data Centre Information session"
     },
     {
       "start": "2026-12-17T21:15:00-07:00",

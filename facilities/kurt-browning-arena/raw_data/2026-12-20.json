@@ -1,0 +1,178 @@
+{
+  "facility_name": "Kurt Browning Arena",
+  "facility_id": "kurt-browning-arena",
+  "source_url": "https://app.univerusrec.com/carolinehubpub/calendars/index.asp",
+  "week_start": "2026-12-20",
+  "week_end": "2026-12-26",
+  "last_updated": "2026-12-07T02:17:41.059972-07:00",
+  "slots": [
+    {
+      "start": "2026-12-20T08:00:00-07:00",
+      "end": "2026-12-20T17:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Weekend  Unassigned - CAHL",
+      "notes": "Weekend Hockey - Unassigned - CAHL"
+    },
+    {
+      "start": "2026-12-20T18:00:00-07:00",
+      "end": "2026-12-20T19:00:00-07:00",
+      "type": "public_skate",
+      "label": "Public Skating",
+      "notes": "Public Skating"
+    },
+    {
+      "start": "2026-12-20T19:15:00-07:00",
+      "end": "2026-12-20T20:15:00-07:00",
+      "type": "other",
+      "label": "GMen Adult League",
+      "notes": "GMen Adult League"
+    },
+    {
+      "start": "2026-12-20T20:30:00-07:00",
+      "end": "2026-12-20T22:00:00-07:00",
+      "type": "other",
+      "label": "Stray Cats Adult League",
+      "notes": "Stray Cats Adult League"
+    },
+    {
+      "start": "2026-12-21T08:00:00-07:00",
+      "end": "2026-12-21T16:00:00-07:00",
+      "type": "other",
+      "label": "PD Day Out of School Care",
+      "notes": "PD Day Out of School Care"
+    },
+    {
+      "start": "2026-12-21T15:30:00-07:00",
+      "end": "2026-12-21T21:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - Viewing Area",
+      "notes": "Minor Hockey Practices - Viewing Area"
+    },
+    {
+      "start": "2026-12-21T18:00:00-07:00",
+      "end": "2026-12-21T19:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U11A Practices",
+      "notes": "Minor Hockey Practices - U11A Practices"
+    },
+    {
+      "start": "2026-12-21T19:00:00-07:00",
+      "end": "2026-12-21T19:15:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD"
+    },
+    {
+      "start": "2026-12-21T19:15:00-07:00",
+      "end": "2026-12-21T20:15:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U13A Practices",
+      "notes": "Minor Hockey Practices - U13A Practices"
+    },
+    {
+      "start": "2026-12-21T20:15:00-07:00",
+      "end": "2026-12-21T20:30:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD"
+    },
+    {
+      "start": "2026-12-21T20:30:00-07:00",
+      "end": "2026-12-21T21:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U18 Practice",
+      "notes": "Minor Hockey Practices - U18 Practice"
+    },
+    {
+      "start": "2026-12-21T21:45:00-07:00",
+      "end": "2026-12-21T22:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD"
+    },
+    {
+      "start": "2026-12-22T08:00:00-07:00",
+      "end": "2026-12-22T16:00:00-07:00",
+      "type": "other",
+      "label": "PD Day Out of School Care",
+      "notes": "PD Day Out of School Care"
+    },
+    {
+      "start": "2026-12-22T20:45:00-07:00",
+      "end": "2026-12-22T21:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U15 Practice",
+      "notes": "Minor Hockey Practices - U15 Practice"
+    },
+    {
+      "start": "2026-12-22T21:45:00-07:00",
+      "end": "2026-12-22T22:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD"
+    },
+    {
+      "start": "2026-12-23T13:00:00-07:00",
+      "end": "2026-12-23T14:00:00-07:00",
+      "type": "public_skate",
+      "label": "Public Skating",
+      "notes": "Public Skating"
+    },
+    {
+      "start": "2026-12-23T14:00:00-07:00",
+      "end": "2026-12-23T15:00:00-07:00",
+      "type": "other",
+      "label": "Sticks & Pucks",
+      "notes": "Sticks & Pucks"
+    },
+    {
+      "start": "2026-12-23T15:00:00-07:00",
+      "end": "2026-12-23T15:15:00-07:00",
+      "type": "other",
+      "label": "Sticks & Pucks",
+      "notes": "Sticks & Pucks"
+    },
+    {
+      "start": "2026-12-23T15:30:00-07:00",
+      "end": "2026-12-23T21:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - Viewing Area",
+      "notes": "Minor Hockey Practices - Viewing Area"
+    },
+    {
+      "start": "2026-12-23T17:45:00-07:00",
+      "end": "2026-12-23T18:45:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U11B Practice",
+      "notes": "Minor Hockey Practices - U11B Practice"
+    },
+    {
+      "start": "2026-12-23T18:45:00-07:00",
+      "end": "2026-12-23T19:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD"
+    },
+    {
+      "start": "2026-12-23T19:00:00-07:00",
+      "end": "2026-12-23T20:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - U13B Practices",
+      "notes": "Minor Hockey Practices - U13B Practices"
+    },
+    {
+      "start": "2026-12-23T20:00:00-07:00",
+      "end": "2026-12-23T20:15:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Practices - FLOOD",
+      "notes": "Minor Hockey Practices - FLOOD"
+    },
+    {
+      "start": "2026-12-26T13:00:00-07:00",
+      "end": "2026-12-26T15:00:00-07:00",
+      "type": "rental",
+      "label": "Ice Rental",
+      "notes": "Private Ice Booking Kathy"
+    }
+  ]
+}
