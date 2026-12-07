@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-11-30T09:19:14.526693Z",
+  "generated_at": "2026-12-07T09:18:35.250814Z",
   "facility": {
     "id": "olds-sportsplex",
     "name": "Olds Sportsplex",
@@ -145,8 +145,8 @@
           "type": "other",
           "start": "2026-11-23T21:45:00-07:00",
           "end": "2026-11-23T23:00:00-07:00",
-          "label": "Berreth Hockey",
-          "notes": "Berreth Hockey",
+          "label": "Berreth Hockey Nov, Dec 2026 PD",
+          "notes": "Berreth Hockey Nov, Dec 2026 PD",
           "color": "#64748B",
           "type_display": "Other"
         },

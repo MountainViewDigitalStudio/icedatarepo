@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-11-30T09:19:14.529807Z",
+  "generated_at": "2026-12-07T09:18:35.253884Z",
   "facility": {
     "id": "olds-sportsplex",
     "name": "Olds Sportsplex",
@@ -16,49 +16,49 @@
       "name": "Main Ice Surface",
       "slots": [
         {
-          "type": "practice",
+          "type": "games",
           "start": "2026-12-13T08:00:00-07:00",
           "end": "2026-12-13T09:15:00-07:00",
-          "label": "U9",
-          "notes": "OMHA Dec 2026 - U9",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
-        },
-        {
-          "type": "games",
-          "start": "2026-12-13T09:30:00-07:00",
-          "end": "2026-12-13T11:15:00-07:00",
-          "label": "Normal flood schedule",
-          "notes": "Tournament 2026/2027 - Normal flood schedule",
+          "label": "U9B vs Chestermere U9C vs Bowden",
+          "notes": "OMHA Dec 2026 - U9B vs Chestermere U9C vs Bowden",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
-          "start": "2026-12-13T11:30:00-07:00",
+          "start": "2026-12-13T09:30:00-07:00",
+          "end": "2026-12-13T11:30:00-07:00",
+          "label": "U13B  A final, flood after 2 and at end of game",
+          "notes": "OMHA U11 U13 Female tournament - U13B  A final, flood after 2 and at end of game",
+          "color": "#EF4444",
+          "type_display": "Games"
+        },
+        {
+          "type": "games",
+          "start": "2026-12-13T11:45:00-07:00",
           "end": "2026-12-13T13:30:00-07:00",
-          "label": "Tournament 2026/2027",
-          "notes": "Tournament 2026/2027",
+          "label": "U11 A final",
+          "notes": "OMHA U11 U13 Female tournament - U11 A final",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
           "start": "2026-12-13T13:45:00-07:00",
-          "end": "2026-12-13T16:00:00-07:00",
-          "label": "Tournament 2026/2027",
-          "notes": "Tournament 2026/2027",
+          "end": "2026-12-13T15:45:00-07:00",
+          "label": "U13 A final flood after 2 and at end of game",
+          "notes": "OMHA U11 U13 Female tournament - U13 A final flood after 2 and at end of game",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
-          "type": "practice",
+          "type": "games",
           "start": "2026-12-13T16:30:00-07:00",
           "end": "2026-12-13T18:45:00-07:00",
-          "label": "U18",
-          "notes": "OMHA Dec 2026 - U18",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
+          "label": "U18B vs Siksika18",
+          "notes": "OMHA Dec 2026 - U18B vs Siksika18",
+          "color": "#EF4444",
+          "type_display": "Games"
         },
         {
           "type": "games",
@@ -136,8 +136,8 @@
           "type": "practice",
           "start": "2026-12-14T20:30:00-07:00",
           "end": "2026-12-14T21:30:00-07:00",
-          "label": "U18 fem",
-          "notes": "OMHA Dec 2026 - U18 fem",
+          "label": "U18 female",
+          "notes": "OMHA Dec 2026 - U18 female",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -172,8 +172,8 @@
           "type": "practice",
           "start": "2026-12-15T18:30:00-07:00",
           "end": "2026-12-15T19:30:00-07:00",
-          "label": "U15A fem",
-          "notes": "OMHA Dec 2026 - U15A fem",
+          "label": "U15A female",
+          "notes": "OMHA Dec 2026 - U15A female",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -190,8 +190,8 @@
           "type": "practice",
           "start": "2026-12-15T21:00:00-07:00",
           "end": "2026-12-15T22:00:00-07:00",
-          "label": "U18B",
-          "notes": "OMHA Dec 2026 - U18B",
+          "label": "U18A",
+          "notes": "OMHA Dec 2026 - U18A",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -376,13 +376,13 @@
           "type_display": "Games"
         },
         {
-          "type": "practice",
+          "type": "games",
           "start": "2026-12-18T20:00:00-07:00",
           "end": "2026-12-18T22:00:00-07:00",
-          "label": "U15",
-          "notes": "OMHA Dec 2026 - U15",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
+          "label": "U15B vs Airdrie",
+          "notes": "OMHA Dec 2026 - U15B vs Airdrie",
+          "color": "#EF4444",
+          "type_display": "Games"
         },
         {
           "type": "games",
@@ -403,22 +403,22 @@
           "type_display": "Games"
         },
         {
-          "type": "practice",
+          "type": "games",
           "start": "2026-12-19T12:00:00-07:00",
           "end": "2026-12-19T13:15:00-07:00",
-          "label": "U9",
-          "notes": "OMHA Dec 2026 - U9",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
+          "label": "U9B vs Sundre U9 fem vs Wildrose",
+          "notes": "OMHA Dec 2026 - U9B vs Sundre U9 fem vs Wildrose",
+          "color": "#EF4444",
+          "type_display": "Games"
         },
         {
-          "type": "practice",
+          "type": "games",
           "start": "2026-12-19T13:30:00-07:00",
           "end": "2026-12-19T15:30:00-07:00",
-          "label": "U13",
-          "notes": "OMHA Dec 2026 - U13",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
+          "label": "U13C vs Blackfalds",
+          "notes": "OMHA Dec 2026 - U13C vs Blackfalds",
+          "color": "#EF4444",
+          "type_display": "Games"
         },
         {
           "type": "practice",
@@ -444,38 +444,47 @@
       "name": "Auxiliary Ice Surface",
       "slots": [
         {
+          "type": "games",
+          "start": "2026-12-13T07:45:00-07:00",
+          "end": "2026-12-13T09:00:00-07:00",
+          "label": "U7 Red vs Didsbury",
+          "notes": "OMHA Dec 2026 - U7 Red vs Didsbury",
+          "color": "#EF4444",
+          "type_display": "Games"
+        },
+        {
           "type": "other",
           "start": "2026-12-13T09:00:00-07:00",
           "end": "2026-12-13T09:45:00-07:00",
-          "label": "Pre Hock",
-          "notes": "OMHA Dec 2026 - Pre Hock",
+          "label": "Pre Hockey",
+          "notes": "OMHA Dec 2026 - Pre Hockey",
           "color": "#64748B",
           "type_display": "Other"
         },
         {
           "type": "games",
           "start": "2026-12-13T10:00:00-07:00",
-          "end": "2026-12-13T11:45:00-07:00",
-          "label": "Normal flood schedule",
-          "notes": "Tournament 2026/2027 - Normal flood schedule",
+          "end": "2026-12-13T12:00:00-07:00",
+          "label": "U13B  B final, flood after 2 and at end of game",
+          "notes": "OMHA U11 U13 Female tournament - U13B  B final, flood after 2 and at end of game",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
-          "start": "2026-12-13T12:00:00-07:00",
+          "start": "2026-12-13T12:15:00-07:00",
           "end": "2026-12-13T14:00:00-07:00",
-          "label": "Tournament 2026/2027",
-          "notes": "Tournament 2026/2027",
+          "label": "U11 B final",
+          "notes": "OMHA U11 U13 Female tournament - U11 B final",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
           "start": "2026-12-13T14:15:00-07:00",
-          "end": "2026-12-13T16:00:00-07:00",
-          "label": "Tournament 2026/2027",
-          "notes": "Tournament 2026/2027",
+          "end": "2026-12-13T16:15:00-07:00",
+          "label": "U13 B final",
+          "notes": "OMHA U11 U13 Female tournament - U13 B final",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -564,8 +573,8 @@
           "type": "practice",
           "start": "2026-12-14T21:00:00-07:00",
           "end": "2026-12-14T22:00:00-07:00",
-          "label": "U18A",
-          "notes": "OMHA Dec 2026 - U18A",
+          "label": "U18B",
+          "notes": "OMHA Dec 2026 - U18B",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -618,8 +627,8 @@
           "type": "practice",
           "start": "2026-12-15T18:00:00-07:00",
           "end": "2026-12-15T19:00:00-07:00",
-          "label": "U15B fem",
-          "notes": "OMHA Dec 2026 - U15B fem",
+          "label": "U15B female",
+          "notes": "OMHA Dec 2026 - U15B female",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -645,8 +654,8 @@
           "type": "practice",
           "start": "2026-12-16T06:45:00-07:00",
           "end": "2026-12-16T07:45:00-07:00",
-          "label": "U18A",
-          "notes": "OMHA Dec 2026 - U18A",
+          "label": "U18B",
+          "notes": "OMHA Dec 2026 - U18B",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -708,8 +717,8 @@
           "type": "practice",
           "start": "2026-12-17T06:45:00-07:00",
           "end": "2026-12-17T07:45:00-07:00",
-          "label": "U18B",
-          "notes": "OMHA Dec 2026 - U18B",
+          "label": "U18A",
+          "notes": "OMHA Dec 2026 - U18A",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -735,8 +744,8 @@
           "type": "practice",
           "start": "2026-12-17T16:00:00-07:00",
           "end": "2026-12-17T17:30:00-07:00",
-          "label": "4:00-4:45 U9A/ U9B 4:45-5:30 U13A fem",
-          "notes": "OMHA Dec 2026 - 4:00-4:45 U9A/ U9B 4:45-5:30 U13A fem",
+          "label": "4:00-4:45 U9A/ U9B 4:45-5:30 U13A female",
+          "notes": "OMHA Dec 2026 - 4:00-4:45 U9A/ U9B 4:45-5:30 U13A female",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -744,8 +753,8 @@
           "type": "practice",
           "start": "2026-12-17T17:45:00-07:00",
           "end": "2026-12-17T18:30:00-07:00",
-          "label": "U13B fem",
-          "notes": "OMHA Dec 2026 - U13B fem",
+          "label": "U13B female",
+          "notes": "OMHA Dec 2026 - U13B female",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -777,6 +786,15 @@
           "type_display": "Practice / Other"
         },
         {
+          "type": "other",
+          "start": "2026-12-18T08:00:00-07:00",
+          "end": "2026-12-18T11:45:00-07:00",
+          "label": "Cascie",
+          "notes": "Cascie",
+          "color": "#64748B",
+          "type_display": "Other"
+        },
+        {
           "type": "shinny",
           "start": "2026-12-18T12:00:00-07:00",
           "end": "2026-12-18T13:00:00-07:00",
@@ -804,15 +822,6 @@
           "type_display": "Games"
         },
         {
-          "type": "practice",
-          "start": "2026-12-18T19:45:00-07:00",
-          "end": "2026-12-18T21:45:00-07:00",
-          "label": "U15",
-          "notes": "OMHA Dec 2026 - U15",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
-        },
-        {
           "type": "games",
           "start": "2026-12-19T08:30:00-07:00",
           "end": "2026-12-19T10:30:00-07:00",
@@ -822,22 +831,22 @@
           "type_display": "Games"
         },
         {
-          "type": "practice",
+          "type": "games",
           "start": "2026-12-19T10:45:00-07:00",
           "end": "2026-12-19T12:45:00-07:00",
-          "label": "U11",
-          "notes": "OMHA Dec 2026 - U11",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
+          "label": "U11C vs Wetaskiwin",
+          "notes": "OMHA Dec 2026 - U11C vs Wetaskiwin",
+          "color": "#EF4444",
+          "type_display": "Games"
         },
         {
-          "type": "practice",
+          "type": "games",
           "start": "2026-12-19T13:00:00-07:00",
           "end": "2026-12-19T15:00:00-07:00",
-          "label": "U13",
-          "notes": "OMHA Dec 2026 - U13",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
+          "label": "U13B vs Camrose",
+          "notes": "OMHA Dec 2026 - U13B vs Camrose",
+          "color": "#EF4444",
+          "type_display": "Games"
         },
         {
           "type": "games",
@@ -847,24 +856,6 @@
           "notes": "OMHA Dec 2026 - U18 fem vs Airdrie",
           "color": "#EF4444",
           "type_display": "Games"
-        },
-        {
-          "type": "practice",
-          "start": "2026-12-19T17:45:00-07:00",
-          "end": "2026-12-19T19:45:00-07:00",
-          "label": "U15",
-          "notes": "OMHA Dec 2026 - U15",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
-        },
-        {
-          "type": "practice",
-          "start": "2026-12-19T20:00:00-07:00",
-          "end": "2026-12-19T22:15:00-07:00",
-          "label": "U18",
-          "notes": "OMHA Dec 2026 - U18",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
         }
       ]
     }

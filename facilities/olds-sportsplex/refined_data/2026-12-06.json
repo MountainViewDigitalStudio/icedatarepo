@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-11-30T09:19:14.528797Z",
+  "generated_at": "2026-12-07T09:18:35.252872Z",
   "facility": {
     "id": "olds-sportsplex",
     "name": "Olds Sportsplex",
@@ -16,13 +16,13 @@
       "name": "Main Ice Surface",
       "slots": [
         {
-          "type": "practice",
+          "type": "games",
           "start": "2026-12-06T08:30:00-07:00",
           "end": "2026-12-06T10:30:00-07:00",
-          "label": "U13",
-          "notes": "OMHA Dec 2026 - U13",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
+          "label": "U13C vs West Country",
+          "notes": "OMHA Dec 2026 - U13C vs West Country",
+          "color": "#EF4444",
+          "type_display": "Games"
         },
         {
           "type": "games",
@@ -118,8 +118,8 @@
           "type": "other",
           "start": "2026-12-07T21:45:00-07:00",
           "end": "2026-12-07T23:00:00-07:00",
-          "label": "Berreth Hockey",
-          "notes": "Berreth Hockey",
+          "label": "Berreth Hockey Nov, Dec 2026 PD",
+          "notes": "Berreth Hockey Nov, Dec 2026 PD",
           "color": "#64748B",
           "type_display": "Other"
         },
@@ -244,8 +244,8 @@
           "type": "practice",
           "start": "2026-12-09T16:00:00-07:00",
           "end": "2026-12-09T17:30:00-07:00",
-          "label": "4:00-4:45 U9C/ U9 fem 4:45-5:15 U11C",
-          "notes": "OMHA Dec 2026 - 4:00-4:45 U9C/ U9 fem 4:45-5:15 U11C",
+          "label": "4:00-4:45 U9C/ U9 fem 4:45-5:30 U11C",
+          "notes": "OMHA Dec 2026 - 4:00-4:45 U9C/ U9 fem 4:45-5:30 U11C",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -406,8 +406,8 @@
           "type": "games",
           "start": "2026-12-11T14:15:00-07:00",
           "end": "2026-12-11T15:45:00-07:00",
-          "label": "U11 Female, Flood at 3:45",
-          "notes": "Tournament 2026/2027 - U11 Female, Flood at 3:45",
+          "label": "Olds U11 vs GHC Blaze, Flood at 3:45",
+          "notes": "OMHA U11 U13 Female tournament - Olds U11 vs GHC Blaze, Flood at 3:45",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -415,44 +415,44 @@
           "type": "games",
           "start": "2026-12-11T16:00:00-07:00",
           "end": "2026-12-11T17:30:00-07:00",
-          "label": "U11 Female Flood at 5:30",
-          "notes": "Tournament 2026/2027 - U11 Female Flood at 5:30",
+          "label": "U11 Vermillion vs Okotoks, Flood at 5:30",
+          "notes": "OMHA U11 U13 Female tournament - U11 Vermillion vs Okotoks, Flood at 5:30",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
           "start": "2026-12-11T17:45:00-07:00",
-          "end": "2026-12-11T19:45:00-07:00",
-          "label": "Flood after second period, no flood before 7:45 game",
-          "notes": "Tournament 2026/2027 - Flood after second period, no flood before 7:45 game",
+          "end": "2026-12-11T19:30:00-07:00",
+          "label": "Olds U13A vs Cochrane, Flood after second period",
+          "notes": "OMHA U11 U13 Female tournament - Olds U13A vs Cochrane, Flood after second period",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
-          "start": "2026-12-11T19:45:00-07:00",
-          "end": "2026-12-11T21:45:00-07:00",
-          "label": "Flood after 1st period",
-          "notes": "Tournament 2026/2027 - Flood after 1st period",
+          "start": "2026-12-11T19:30:00-07:00",
+          "end": "2026-12-11T21:15:00-07:00",
+          "label": "U13B Olds U13B vs Fort McMurray, Flood after 1st period",
+          "notes": "OMHA U11 U13 Female tournament - U13B Olds U13B vs Fort McMurray, Flood after 1st period",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
-          "start": "2026-12-12T07:45:00-07:00",
-          "end": "2026-12-12T09:15:00-07:00",
-          "label": "Flood at second period and  9:15",
-          "notes": "Tournament 2026/2027 - Flood at second period and  9:15",
+          "start": "2026-12-12T08:00:00-07:00",
+          "end": "2026-12-12T09:30:00-07:00",
+          "label": "U11 Olds U11 vs Vermillion Flood at 9:30",
+          "notes": "OMHA U11 U13 Female tournament - U11 Olds U11 vs Vermillion Flood at 9:30",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
-          "start": "2026-12-12T09:30:00-07:00",
+          "start": "2026-12-12T09:45:00-07:00",
           "end": "2026-12-12T11:30:00-07:00",
-          "label": "Flood after 2nd period",
-          "notes": "Tournament 2026/2027 - Flood after 2nd period",
+          "label": "U13A Olds U13A vs Lloydminister, Flood after 2nd period",
+          "notes": "OMHA U11 U13 Female tournament - U13A Olds U13A vs Lloydminister, Flood after 2nd period",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -460,8 +460,8 @@
           "type": "games",
           "start": "2026-12-12T11:30:00-07:00",
           "end": "2026-12-12T13:15:00-07:00",
-          "label": "flood after 1st period",
-          "notes": "Tournament 2026/2027 - flood after 1st period",
+          "label": "U13B fem Olds u13B vs Wainwrightflood after 1st period and at 1:15",
+          "notes": "OMHA U11 U13 Female tournament - U13B fem Olds u13B vs Wainwrightflood after 1st period and at 1:15",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -469,8 +469,8 @@
           "type": "games",
           "start": "2026-12-12T13:30:00-07:00",
           "end": "2026-12-12T15:00:00-07:00",
-          "label": "Flood before game and second period",
-          "notes": "Tournament 2026/2027 - Flood before game and second period",
+          "label": "U11 Olds U11 vs Okotoks, flood at 3:00",
+          "notes": "OMHA U11 U13 Female tournament - U11 Olds U11 vs Okotoks, flood at 3:00",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -478,8 +478,8 @@
           "type": "games",
           "start": "2026-12-12T15:15:00-07:00",
           "end": "2026-12-12T17:00:00-07:00",
-          "label": "Flood after 1st period",
-          "notes": "Tournament 2026/2027 - Flood after 1st period",
+          "label": "U13A fem Olds u13A vs Edson, flood after 2nd period, and at 5:00",
+          "notes": "OMHA U11 U13 Female tournament - U13A fem Olds u13A vs Edson, flood after 2nd period, and at 5:00",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -495,9 +495,9 @@
         {
           "type": "games",
           "start": "2026-12-12T19:30:00-07:00",
-          "end": "2026-12-12T21:15:00-07:00",
-          "label": "Tournament 2026/2027",
-          "notes": "Tournament 2026/2027",
+          "end": "2026-12-12T21:30:00-07:00",
+          "label": "U13B fem Olds U13B vs Fort  Saskatchewan, flood after 2nd period",
+          "notes": "OMHA U11 U13 Female tournament - U13B fem Olds U13B vs Fort  Saskatchewan, flood after 2nd period",
           "color": "#EF4444",
           "type_display": "Games"
         }
@@ -516,13 +516,13 @@
           "type_display": "Games"
         },
         {
-          "type": "practice",
+          "type": "games",
           "start": "2026-12-06T09:45:00-07:00",
           "end": "2026-12-06T11:45:00-07:00",
-          "label": "U11",
-          "notes": "OMHA Dec 2026 - U11",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
+          "label": "U11C vs New Sarepta",
+          "notes": "OMHA Dec 2026 - U11C vs New Sarepta",
+          "color": "#EF4444",
+          "type_display": "Games"
         },
         {
           "type": "public",
@@ -543,13 +543,13 @@
           "type_display": "Games"
         },
         {
-          "type": "practice",
+          "type": "other",
           "start": "2026-12-06T15:45:00-07:00",
           "end": "2026-12-06T17:45:00-07:00",
-          "label": "U15",
-          "notes": "OMHA Dec 2026 - U15",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
+          "label": "OMHA",
+          "notes": "OMHA Dec 2026 - OMHA",
+          "color": "#64748B",
+          "type_display": "Other"
         },
         {
           "type": "other",
@@ -833,45 +833,45 @@
         {
           "type": "games",
           "start": "2026-12-11T17:30:00-07:00",
-          "end": "2026-12-11T19:30:00-07:00",
-          "label": "Flood after second period,  no flood before 7:30 game",
-          "notes": "Tournament 2026/2027 - Flood after second period,  no flood before 7:30 game",
+          "end": "2026-12-11T19:15:00-07:00",
+          "label": "U13A  Wainwright vs Fort Saskatchewan, Flood after second period",
+          "notes": "OMHA U11 U13 Female tournament - U13A  Wainwright vs Fort Saskatchewan, Flood after second period",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
-          "start": "2026-12-11T19:30:00-07:00",
-          "end": "2026-12-11T21:30:00-07:00",
-          "label": "Flood after 1st period",
-          "notes": "Tournament 2026/2027 - Flood after 1st period",
+          "start": "2026-12-11T19:15:00-07:00",
+          "end": "2026-12-11T21:00:00-07:00",
+          "label": "U13B  Edson vs Lloydminister, Flood after 1st period",
+          "notes": "OMHA U11 U13 Female tournament - U13B  Edson vs Lloydminister, Flood after 1st period",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
-          "start": "2026-12-12T08:00:00-07:00",
-          "end": "2026-12-12T09:30:00-07:00",
-          "label": "Flood at second period and 9:30",
-          "notes": "Tournament 2026/2027 - Flood at second period and 9:30",
+          "start": "2026-12-12T08:15:00-07:00",
+          "end": "2026-12-12T09:45:00-07:00",
+          "label": "U11 fem GHC Blaze vs Okotoks, flood at 9:45",
+          "notes": "OMHA U11 U13 Female tournament - U11 fem GHC Blaze vs Okotoks, flood at 9:45",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
-          "start": "2026-12-12T09:45:00-07:00",
-          "end": "2026-12-12T11:30:00-07:00",
-          "label": "flood after second period",
-          "notes": "Tournament 2026/2027 - flood after second period",
+          "start": "2026-12-12T10:00:00-07:00",
+          "end": "2026-12-12T11:45:00-07:00",
+          "label": "U13A fem Cochrane vs Edson, flood after second period",
+          "notes": "OMHA U11 U13 Female tournament - U13A fem Cochrane vs Edson, flood after second period",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
           "type": "games",
-          "start": "2026-12-12T11:30:00-07:00",
+          "start": "2026-12-12T11:45:00-07:00",
           "end": "2026-12-12T13:30:00-07:00",
-          "label": "flood after 1st period",
-          "notes": "Tournament 2026/2027 - flood after 1st period",
+          "label": "U13B Fort Saskatchewan vs For McMurray, Flood after 1st, and at 1:30",
+          "notes": "OMHA U11 U13 Female tournament - U13B Fort Saskatchewan vs For McMurray, Flood after 1st, and at 1:30",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -879,8 +879,8 @@
           "type": "games",
           "start": "2026-12-12T13:45:00-07:00",
           "end": "2026-12-12T15:15:00-07:00",
-          "label": "Flood before game and second period",
-          "notes": "Tournament 2026/2027 - Flood before game and second period",
+          "label": "U11 Vermillion vs GHC Blaze, flood at 3:15",
+          "notes": "OMHA U11 U13 Female tournament - U11 Vermillion vs GHC Blaze, flood at 3:15",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -888,8 +888,8 @@
           "type": "games",
           "start": "2026-12-12T15:30:00-07:00",
           "end": "2026-12-12T17:15:00-07:00",
-          "label": "Flood after 1st period",
-          "notes": "Tournament 2026/2027 - Flood after 1st period",
+          "label": "U13A Lloyd vs Cochrane, Flood after 2nd period",
+          "notes": "OMHA U11 U13 Female tournament - U13A Lloyd vs Cochrane, Flood after 2nd period",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -897,8 +897,8 @@
           "type": "games",
           "start": "2026-12-12T17:15:00-07:00",
           "end": "2026-12-12T19:00:00-07:00",
-          "label": "Flood before game and after 2nd period",
-          "notes": "Tournament 2026/2027 - Flood before game and after 2nd period",
+          "label": "U13B  Wainwright vs Fort McMurray, Flood after 1st period, and after game",
+          "notes": "OMHA U11 U13 Female tournament - U13B  Wainwright vs Fort McMurray, Flood after 1st period, and after game",
           "color": "#EF4444",
           "type_display": "Games"
         },
