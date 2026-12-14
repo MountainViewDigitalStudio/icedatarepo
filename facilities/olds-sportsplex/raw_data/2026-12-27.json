@@ -1,0 +1,399 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-14T09:21:06.714507Z",
+  "facility": {
+    "id": "olds-sportsplex",
+    "name": "Olds Sportsplex",
+    "city": "Olds",
+    "address": "5133 52 St, Olds, AB",
+    "source_url": "https://app.univerusrec.com/oldsrecreationpub/calendars/facilities/index.asp"
+  },
+  "week": {
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-02",
+    "sunday": "2026-12-27"
+  },
+  "ice_surfaces": {
+    "main": {
+      "name": "Main Ice Surface",
+      "slots": [
+        {
+          "type": "practice",
+          "start": "2026-12-28T08:00:00-07:00",
+          "end": "2026-12-28T22:00:00-07:00",
+          "label": "OMHA",
+          "notes": "OMHA"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-29T16:30:00-07:00",
+          "end": "2026-12-29T17:30:00-07:00",
+          "label": "U11C/ U11B",
+          "notes": "OMHA Dec 2026 - U11C/ U11B"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-29T17:45:00-07:00",
+          "end": "2026-12-29T18:45:00-07:00",
+          "label": "U9C/ U9 fem",
+          "notes": "OMHA Dec 2026 - U9C/ U9 fem"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-29T19:00:00-07:00",
+          "end": "2026-12-29T20:00:00-07:00",
+          "label": "U15AA",
+          "notes": "OMHA Dec 2026 - U15AA"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-29T20:15:00-07:00",
+          "end": "2026-12-29T21:15:00-07:00",
+          "label": "U18AA",
+          "notes": "OMHA Dec 2026 - U18AA"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T08:00:00-07:00",
+          "end": "2026-12-30T21:00:00-07:00",
+          "label": "Backpack Program",
+          "notes": "Backpack Program"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T09:45:00-07:00",
+          "end": "2026-12-30T10:45:00-07:00",
+          "label": "2 rooms",
+          "notes": "Olds Figure Skating Club 2026/27 - 2 rooms"
+        },
+        {
+          "type": "public_skate",
+          "start": "2026-12-30T11:00:00-07:00",
+          "end": "2026-12-30T12:45:00-07:00",
+          "label": "Public Skating",
+          "notes": "Sportsples skating times - Public Skating"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T13:00:00-07:00",
+          "end": "2026-12-30T14:00:00-07:00",
+          "label": "Olds Figure Skating Club 2026/27",
+          "notes": "Olds Figure Skating Club 2026/27"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T14:30:00-07:00",
+          "end": "2026-12-30T15:30:00-07:00",
+          "label": "U15A Female",
+          "notes": "OMHA Dec 2026 - U15A Female"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T15:45:00-07:00",
+          "end": "2026-12-30T16:45:00-07:00",
+          "label": "U13A",
+          "notes": "OMHA Dec 2026 - U13A"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T17:00:00-07:00",
+          "end": "2026-12-30T18:00:00-07:00",
+          "label": "U11A",
+          "notes": "OMHA Dec 2026 - U11A"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T18:15:00-07:00",
+          "end": "2026-12-30T19:15:00-07:00",
+          "label": "U15A",
+          "notes": "OMHA Dec 2026 - U15A"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T19:30:00-07:00",
+          "end": "2026-12-30T20:30:00-07:00",
+          "label": "U18A",
+          "notes": "OMHA Dec 2026 - U18A"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T20:45:00-07:00",
+          "end": "2026-12-30T21:45:00-07:00",
+          "label": "U18AA",
+          "notes": "OMHA Dec 2026 - U18AA"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T08:00:00-07:00",
+          "end": "2026-12-31T21:00:00-07:00",
+          "label": "Backpack Program",
+          "notes": "Backpack Program"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T10:00:00-07:00",
+          "end": "2026-12-31T11:00:00-07:00",
+          "label": "4 tables and 2 chairs in the lobby please 2019 Longhorns - 1 room",
+          "notes": "Longhorns Nov, Dec 2026 inv - 4 tables and 2 chairs in the lobby please 2019 Longhorns - 1 room"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T11:15:00-07:00",
+          "end": "2026-12-31T12:15:00-07:00",
+          "label": "2017 Longhorns - 1 room",
+          "notes": "Longhorns Nov, Dec 2026 inv - 2017 Longhorns - 1 room"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T12:30:00-07:00",
+          "end": "2026-12-31T13:30:00-07:00",
+          "label": "2015 Longhorns - 1 room",
+          "notes": "Longhorns Nov, Dec 2026 inv - 2015 Longhorns - 1 room"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T13:45:00-07:00",
+          "end": "2026-12-31T14:45:00-07:00",
+          "label": "U13 Female Longhorns",
+          "notes": "Longhorns Nov, Dec 2026 inv - U13 Female Longhorns"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T15:00:00-07:00",
+          "end": "2026-12-31T16:00:00-07:00",
+          "label": "2014 Longhorns",
+          "notes": "Longhorns Nov, Dec 2026 inv - 2014 Longhorns"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T08:30:00-07:00",
+          "end": "2027-01-02T10:30:00-07:00",
+          "label": "U11C vs Blackfalds",
+          "notes": "OMHA Jan 2027 - March 2027 - U11C vs Blackfalds"
+        },
+        {
+          "type": "practice",
+          "start": "2027-01-02T10:45:00-07:00",
+          "end": "2027-01-02T12:00:00-07:00",
+          "label": "U9",
+          "notes": "OMHA Jan 2027 - March 2027 - U9"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T12:15:00-07:00",
+          "end": "2027-01-02T14:15:00-07:00",
+          "label": "U15A vs Renegades",
+          "notes": "OMHA Jan 2027 - March 2027 - U15A vs Renegades"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T14:30:00-07:00",
+          "end": "2027-01-02T16:45:00-07:00",
+          "label": "U15AA vs Central Alberta Selects",
+          "notes": "OMHA Jan 2027 - March 2027 - U15AA vs Central Alberta Selects"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T17:00:00-07:00",
+          "end": "2027-01-02T19:15:00-07:00",
+          "label": "U13B vs 3 C's",
+          "notes": "OMHA Jan 2027 - March 2027 - U13B vs 3 C's"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T19:30:00-07:00",
+          "end": "2027-01-02T22:00:00-07:00",
+          "label": "U18AA vs CRAA Gold",
+          "notes": "OMHA Jan 2027 - March 2027 - U18AA vs CRAA Gold"
+        }
+      ]
+    },
+    "auxiliary": {
+      "name": "Auxiliary Ice Surface",
+      "slots": [
+        {
+          "type": "public_skate",
+          "start": "2026-12-27T12:00:00-07:00",
+          "end": "2026-12-27T13:15:00-07:00",
+          "label": "Public Skating",
+          "notes": "Sportsples skating times - Public Skating"
+        },
+        {
+          "type": "public_skate",
+          "start": "2026-12-27T13:30:00-07:00",
+          "end": "2026-12-27T15:00:00-07:00",
+          "label": "Public Skating",
+          "notes": "Sportsples skating times - Public Skating"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-27T15:30:00-07:00",
+          "end": "2026-12-27T17:00:00-07:00",
+          "label": "Sticks and Pucks",
+          "notes": "Sportsples skating times - Sticks and Pucks"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-28T08:00:00-07:00",
+          "end": "2026-12-28T22:00:00-07:00",
+          "label": "OMHA",
+          "notes": "OMHA"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-29T11:30:00-07:00",
+          "end": "2026-12-29T13:30:00-07:00",
+          "label": "Sticks and Pucks",
+          "notes": "Sportsples skating times - Sticks and Pucks"
+        },
+        {
+          "type": "public_skate",
+          "start": "2026-12-29T14:00:00-07:00",
+          "end": "2026-12-29T16:00:00-07:00",
+          "label": "Public Skating",
+          "notes": "Sportsples skating times - Public Skating"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-29T17:00:00-07:00",
+          "end": "2026-12-29T18:00:00-07:00",
+          "label": "OMHA Dec 2026",
+          "notes": "OMHA Dec 2026"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T10:30:00-07:00",
+          "end": "2026-12-30T11:30:00-07:00",
+          "label": "OMHA Dec 2026",
+          "notes": "OMHA Dec 2026"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T11:45:00-07:00",
+          "end": "2026-12-30T12:45:00-07:00",
+          "label": "U13C",
+          "notes": "OMHA Dec 2026 - U13C"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T13:00:00-07:00",
+          "end": "2026-12-30T14:00:00-07:00",
+          "label": "U15AA",
+          "notes": "OMHA Dec 2026 - U15AA"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T14:15:00-07:00",
+          "end": "2026-12-30T15:15:00-07:00",
+          "label": "U15B",
+          "notes": "OMHA Dec 2026 - U15B"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T15:30:00-07:00",
+          "end": "2026-12-30T16:30:00-07:00",
+          "label": "U13B",
+          "notes": "OMHA Dec 2026 - U13B"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T16:45:00-07:00",
+          "end": "2026-12-30T17:45:00-07:00",
+          "label": "U7 Red",
+          "notes": "OMHA Dec 2026 - U7 Red"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T18:00:00-07:00",
+          "end": "2026-12-30T19:00:00-07:00",
+          "label": "U9A",
+          "notes": "OMHA Dec 2026 - U9A"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-30T19:15:00-07:00",
+          "end": "2026-12-30T20:45:00-07:00",
+          "label": "U13AA",
+          "notes": "OMHA Dec 2026 - U13AA"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T09:00:00-07:00",
+          "end": "2026-12-31T10:15:00-07:00",
+          "label": "Sticks and Pucks",
+          "notes": "Sportsples skating times - Sticks and Pucks"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T10:45:00-07:00",
+          "end": "2026-12-31T11:45:00-07:00",
+          "label": "2018 Longhorns",
+          "notes": "Longhorns Nov, Dec 2026 inv - 2018 Longhorns"
+        },
+        {
+          "type": "public_skate",
+          "start": "2026-12-31T12:00:00-07:00",
+          "end": "2026-12-31T13:00:00-07:00",
+          "label": "Public Skating",
+          "notes": "Sportsples skating times - Public Skating"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T13:15:00-07:00",
+          "end": "2026-12-31T14:15:00-07:00",
+          "label": "U11 Female Longhorns",
+          "notes": "Longhorns Nov, Dec 2026 inv - U11 Female Longhorns"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-31T14:30:00-07:00",
+          "end": "2026-12-31T15:30:00-07:00",
+          "label": "U15 Female Longhorns",
+          "notes": "Longhorns Nov, Dec 2026 inv - U15 Female Longhorns"
+        },
+        {
+          "type": "practice",
+          "start": "2027-01-02T09:00:00-07:00",
+          "end": "2027-01-02T10:15:00-07:00",
+          "label": "U7",
+          "notes": "OMHA Jan 2027 - March 2027 - U7"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T10:30:00-07:00",
+          "end": "2027-01-02T12:30:00-07:00",
+          "label": "U13A vs Rocky Mountain House",
+          "notes": "OMHA Jan 2027 - March 2027 - U13A vs Rocky Mountain House"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T12:45:00-07:00",
+          "end": "2027-01-02T14:45:00-07:00",
+          "label": "U11A vs Okotoks",
+          "notes": "OMHA Jan 2027 - March 2027 - U11A vs Okotoks"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T15:00:00-07:00",
+          "end": "2027-01-02T17:15:00-07:00",
+          "label": "U13AA vs West Central",
+          "notes": "OMHA Jan 2027 - March 2027 - U13AA vs West Central"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T17:30:00-07:00",
+          "end": "2027-01-02T19:30:00-07:00",
+          "label": "U15B vs Sylvan Lake",
+          "notes": "OMHA Jan 2027 - March 2027 - U15B vs Sylvan Lake"
+        },
+        {
+          "type": "game",
+          "start": "2027-01-02T19:45:00-07:00",
+          "end": "2027-01-02T22:00:00-07:00",
+          "label": "U18A vs Innisfafil",
+          "notes": "OMHA Jan 2027 - March 2027 - U18A vs Innisfafil"
+        }
+      ]
+    }
+  }
+}

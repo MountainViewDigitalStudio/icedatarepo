@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-07T09:17:49.212835Z",
+  "generated_at": "2026-12-14T09:21:06.714507Z",
   "facility": {
     "id": "olds-sportsplex",
     "name": "Olds Sportsplex",
@@ -44,13 +44,6 @@
           "end": "2026-12-20T16:45:00-07:00",
           "label": "U15A fem vs Okotoks",
           "notes": "OMHA Dec 2026 - U15A fem vs Okotoks"
-        },
-        {
-          "type": "game",
-          "start": "2026-12-20T17:00:00-07:00",
-          "end": "2026-12-20T19:15:00-07:00",
-          "label": "U18A vs Stettler",
-          "notes": "OMHA Dec 2026 - U18A vs Stettler"
         },
         {
           "type": "game",
@@ -163,11 +156,11 @@
           "notes": "OMHA Dec 2026 - U13A fem vs Cranbrook"
         },
         {
-          "type": "public_skate",
+          "type": "practice",
           "start": "2026-12-20T12:00:00-07:00",
           "end": "2026-12-20T13:15:00-07:00",
           "label": "Grizzlys Skate with Santa",
-          "notes": "Public Skating - Grizzlys Skate with Santa"
+          "notes": "Sportsples skating times - Grizzlys Skate with Santa"
         },
         {
           "type": "game",
@@ -199,17 +192,45 @@
         },
         {
           "type": "practice",
-          "start": "2026-12-21T12:00:00-07:00",
+          "start": "2026-12-21T11:30:00-07:00",
           "end": "2026-12-21T13:00:00-07:00",
           "label": "Sticks and Pucks 2026/2027",
           "notes": "Sticks and Pucks 2026/2027"
+        },
+        {
+          "type": "stick_and_puck",
+          "start": "2026-12-21T16:00:00-07:00",
+          "end": "2026-12-21T17:45:00-07:00",
+          "label": "Stick and Puck",
+          "notes": "Sportsples skating times - Stick and Puck"
+        },
+        {
+          "type": "public_skate",
+          "start": "2026-12-21T18:00:00-07:00",
+          "end": "2026-12-21T20:00:00-07:00",
+          "label": "Public Skating",
+          "notes": "Sportsples skating times - Public Skating"
         },
         {
           "type": "public_skate",
           "start": "2026-12-22T12:00:00-07:00",
           "end": "2026-12-22T13:00:00-07:00",
           "label": "Public Skating",
-          "notes": "Public Skating"
+          "notes": "Sportsples skating times - Public Skating"
+        },
+        {
+          "type": "stick_and_puck",
+          "start": "2026-12-22T13:30:00-07:00",
+          "end": "2026-12-22T14:45:00-07:00",
+          "label": "Stick and Puck",
+          "notes": "Sportsples skating times - Stick and Puck"
+        },
+        {
+          "type": "practice",
+          "start": "2026-12-22T15:00:00-07:00",
+          "end": "2026-12-22T16:00:00-07:00",
+          "label": "Norrie",
+          "notes": "Norrie"
         },
         {
           "type": "practice",
@@ -241,17 +262,31 @@
         },
         {
           "type": "practice",
-          "start": "2026-12-23T12:00:00-07:00",
+          "start": "2026-12-23T11:30:00-07:00",
           "end": "2026-12-23T13:00:00-07:00",
           "label": "Sticks and Pucks 2026/2027",
           "notes": "Sticks and Pucks 2026/2027"
         },
         {
+          "type": "public_skate",
+          "start": "2026-12-23T14:00:00-07:00",
+          "end": "2026-12-23T16:00:00-07:00",
+          "label": "Public Skating",
+          "notes": "Sportsples skating times - Public Skating"
+        },
+        {
           "type": "practice",
-          "start": "2026-12-24T10:45:00-07:00",
+          "start": "2026-12-24T10:30:00-07:00",
           "end": "2026-12-24T11:45:00-07:00",
           "label": "Sticks and Pucks 2026/2027",
           "notes": "Sticks and Pucks 2026/2027"
+        },
+        {
+          "type": "public_skate",
+          "start": "2026-12-24T12:00:00-07:00",
+          "end": "2026-12-24T13:30:00-07:00",
+          "label": "Public Skating",
+          "notes": "Sportsples skating times - Public Skating"
         }
       ]
     }
