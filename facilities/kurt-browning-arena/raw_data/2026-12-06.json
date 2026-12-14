@@ -4,7 +4,7 @@
   "source_url": "https://app.univerusrec.com/carolinehubpub/calendars/index.asp",
   "week_start": "2026-12-06",
   "week_end": "2026-12-12",
-  "last_updated": "2026-12-07T02:17:40.880747-07:00",
+  "last_updated": "2026-12-14T02:20:48.551819-07:00",
   "slots": [
     {
       "start": "2026-12-06T10:30:00-07:00",
@@ -61,6 +61,20 @@
       "type": "other",
       "label": "GMen Adult League",
       "notes": "GMen Adult League"
+    },
+    {
+      "start": "2026-12-06T20:30:00-07:00",
+      "end": "2026-12-06T22:15:00-07:00",
+      "type": "other",
+      "label": "Stray Cats Adult League",
+      "notes": "Stray Cats Adult League"
+    },
+    {
+      "start": "2026-12-07T08:30:00-07:00",
+      "end": "2026-12-07T15:00:00-07:00",
+      "type": "other",
+      "label": "School Curling",
+      "notes": "School Curling"
     },
     {
       "start": "2026-12-07T15:30:00-07:00",
@@ -133,6 +147,13 @@
       "notes": "Minor Hockey Practices - FLOOD"
     },
     {
+      "start": "2026-12-08T08:30:00-07:00",
+      "end": "2026-12-08T15:00:00-07:00",
+      "type": "other",
+      "label": "School Curling",
+      "notes": "School Curling"
+    },
+    {
       "start": "2026-12-08T15:30:00-07:00",
       "end": "2026-12-08T16:00:00-07:00",
       "type": "rental",
@@ -203,6 +224,13 @@
       "notes": "Monthly Meetings-Taqa"
     },
     {
+      "start": "2026-12-09T08:30:00-07:00",
+      "end": "2026-12-09T15:00:00-07:00",
+      "type": "other",
+      "label": "School Curling",
+      "notes": "School Curling"
+    },
+    {
       "start": "2026-12-09T15:30:00-07:00",
       "end": "2026-12-09T21:00:00-07:00",
       "type": "practice",
@@ -257,6 +285,13 @@
       "type": "practice",
       "label": "Hockey - Cowboy Adult League - Cowboy Mens Hockey",
       "notes": "Cowboy Adult League - Cowboy Mens Hockey"
+    },
+    {
+      "start": "2026-12-10T08:30:00-07:00",
+      "end": "2026-12-10T15:00:00-07:00",
+      "type": "other",
+      "label": "School Curling",
+      "notes": "School Curling"
     },
     {
       "start": "2026-12-10T09:00:00-07:00",

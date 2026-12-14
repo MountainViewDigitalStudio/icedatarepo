@@ -4,7 +4,7 @@
   "source_url": "https://app.univerusrec.com/carolinehubpub/calendars/index.asp",
   "week_start": "2026-12-20",
   "week_end": "2026-12-26",
-  "last_updated": "2026-12-07T02:17:41.059972-07:00",
+  "last_updated": "2026-12-14T02:20:48.832764-07:00",
   "slots": [
     {
       "start": "2026-12-20T08:00:00-07:00",
@@ -49,20 +49,6 @@
       "notes": "Minor Hockey Practices - Viewing Area"
     },
     {
-      "start": "2026-12-21T18:00:00-07:00",
-      "end": "2026-12-21T19:00:00-07:00",
-      "type": "practice",
-      "label": "Hockey - Minor Hockey Practices - U11A Practices",
-      "notes": "Minor Hockey Practices - U11A Practices"
-    },
-    {
-      "start": "2026-12-21T19:00:00-07:00",
-      "end": "2026-12-21T19:15:00-07:00",
-      "type": "practice",
-      "label": "Hockey - Minor Hockey Practices - FLOOD",
-      "notes": "Minor Hockey Practices - FLOOD"
-    },
-    {
       "start": "2026-12-21T19:15:00-07:00",
       "end": "2026-12-21T20:15:00-07:00",
       "type": "practice",
@@ -72,20 +58,6 @@
     {
       "start": "2026-12-21T20:15:00-07:00",
       "end": "2026-12-21T20:30:00-07:00",
-      "type": "practice",
-      "label": "Hockey - Minor Hockey Practices - FLOOD",
-      "notes": "Minor Hockey Practices - FLOOD"
-    },
-    {
-      "start": "2026-12-21T20:30:00-07:00",
-      "end": "2026-12-21T21:45:00-07:00",
-      "type": "practice",
-      "label": "Hockey - Minor Hockey Practices - U18 Practice",
-      "notes": "Minor Hockey Practices - U18 Practice"
-    },
-    {
-      "start": "2026-12-21T21:45:00-07:00",
-      "end": "2026-12-21T22:00:00-07:00",
       "type": "practice",
       "label": "Hockey - Minor Hockey Practices - FLOOD",
       "notes": "Minor Hockey Practices - FLOOD"
