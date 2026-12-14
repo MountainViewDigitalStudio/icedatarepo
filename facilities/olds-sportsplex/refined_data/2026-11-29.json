@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-07T09:18:35.251772Z",
+  "generated_at": "2026-12-14T09:22:17.341960Z",
   "facility": {
     "id": "olds-sportsplex",
     "name": "Olds Sportsplex",
@@ -20,7 +20,7 @@
           "start": "2026-11-29T08:45:00-07:00",
           "end": "2026-11-29T10:00:00-07:00",
           "label": "U9B vs Didsbury U9C vs Renegades",
-          "notes": "OMHA November 2026 - U9B vs Didsbury U9C vs Renegades",
+          "notes": "OMHA November 2026 inv - U9B vs Didsbury U9C vs Renegades",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -29,7 +29,7 @@
           "start": "2026-11-29T10:15:00-07:00",
           "end": "2026-11-29T12:15:00-07:00",
           "label": "U13B female vs Medicine Hat",
-          "notes": "OMHA November 2026 - U13B female vs Medicine Hat",
+          "notes": "OMHA November 2026 inv - U13B female vs Medicine Hat",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -38,7 +38,7 @@
           "start": "2026-11-29T12:30:00-07:00",
           "end": "2026-11-29T14:30:00-07:00",
           "label": "U15A fem vs West Central",
-          "notes": "OMHA November 2026 - U15A fem vs West Central",
+          "notes": "OMHA November 2026 inv - U15A fem vs West Central",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -47,7 +47,7 @@
           "start": "2026-11-29T14:45:00-07:00",
           "end": "2026-11-29T16:45:00-07:00",
           "label": "U15C vs Lacombe",
-          "notes": "OMHA November 2026 - U15C vs Lacombe",
+          "notes": "OMHA November 2026 inv - U15C vs Lacombe",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -56,7 +56,7 @@
           "start": "2026-11-29T17:00:00-07:00",
           "end": "2026-11-29T19:15:00-07:00",
           "label": "U18A vs Red Deer",
-          "notes": "OMHA November 2026 - U18A vs Red Deer",
+          "notes": "OMHA November 2026 inv - U18A vs Red Deer",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -73,8 +73,8 @@
           "type": "practice",
           "start": "2026-11-30T06:15:00-07:00",
           "end": "2026-11-30T07:30:00-07:00",
-          "label": "Broncos Hockey 2026/2027 Practices",
-          "notes": "Broncos Hockey 2026/2027 Practices",
+          "label": "Broncos Nov 2026 Practices INV",
+          "notes": "Broncos Nov 2026 Practices INV",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -82,8 +82,8 @@
           "type": "practice",
           "start": "2026-11-30T11:00:00-07:00",
           "end": "2026-11-30T11:45:00-07:00",
-          "label": "Grizzlys Nov 2026- March 2027",
-          "notes": "Grizzlys Nov 2026- March 2027 - Practice",
+          "label": "Grizzlys Nov 2026 inv",
+          "notes": "Grizzlys Nov 2026 inv - Practice",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -91,8 +91,8 @@
           "type": "practice",
           "start": "2026-11-30T12:00:00-07:00",
           "end": "2026-11-30T12:45:00-07:00",
-          "label": "Grizzlys Nov 2026- March 2027",
-          "notes": "Grizzlys Nov 2026- March 2027 - Practice",
+          "label": "Grizzlys Nov 2026 inv",
+          "notes": "Grizzlys Nov 2026 inv - Practice",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -110,7 +110,7 @@
           "start": "2026-11-30T16:00:00-07:00",
           "end": "2026-11-30T16:45:00-07:00",
           "label": "U9C/ U9 fem",
-          "notes": "OMHA November 2026 - U9C/ U9 fem",
+          "notes": "OMHA November 2026 inv - U9C/ U9 fem",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -119,7 +119,7 @@
           "start": "2026-11-30T16:45:00-07:00",
           "end": "2026-11-30T17:30:00-07:00",
           "label": "U11 Female",
-          "notes": "OMHA November 2026 - U11 Female",
+          "notes": "OMHA November 2026 inv - U11 Female",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -128,7 +128,7 @@
           "start": "2026-11-30T17:45:00-07:00",
           "end": "2026-11-30T18:15:00-07:00",
           "label": "U13A female",
-          "notes": "OMHA November 2026 - U13A female",
+          "notes": "OMHA November 2026 inv - U13A female",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -137,7 +137,7 @@
           "start": "2026-11-30T18:15:00-07:00",
           "end": "2026-11-30T18:45:00-07:00",
           "label": "U13AF/U13BF",
-          "notes": "OMHA November 2026 - U13AF/U13BF",
+          "notes": "OMHA November 2026 inv - U13AF/U13BF",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -146,7 +146,7 @@
           "start": "2026-11-30T18:45:00-07:00",
           "end": "2026-11-30T19:15:00-07:00",
           "label": "U13B Female",
-          "notes": "OMHA November 2026 - U13B Female",
+          "notes": "OMHA November 2026 inv - U13B Female",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -155,7 +155,7 @@
           "start": "2026-11-30T19:30:00-07:00",
           "end": "2026-11-30T20:15:00-07:00",
           "label": "U15A",
-          "notes": "OMHA November 2026 - U15A",
+          "notes": "OMHA November 2026 inv - U15A",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -164,7 +164,7 @@
           "start": "2026-11-30T20:30:00-07:00",
           "end": "2026-11-30T21:30:00-07:00",
           "label": "U18 fem",
-          "notes": "OMHA November 2026 - U18 fem",
+          "notes": "OMHA November 2026 inv - U18 fem",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -556,7 +556,7 @@
           "start": "2026-11-29T08:45:00-07:00",
           "end": "2026-11-29T09:30:00-07:00",
           "label": "Pre Hockey",
-          "notes": "OMHA November 2026 - Pre Hockey",
+          "notes": "OMHA November 2026 inv - Pre Hockey",
           "color": "#64748B",
           "type_display": "Other"
         },
@@ -565,25 +565,25 @@
           "start": "2026-11-29T09:45:00-07:00",
           "end": "2026-11-29T11:45:00-07:00",
           "label": "U11 fem vs West Central",
-          "notes": "OMHA November 2026 - U11 fem vs West Central",
+          "notes": "OMHA November 2026 inv - U11 fem vs West Central",
           "color": "#EF4444",
           "type_display": "Games"
         },
         {
-          "type": "public",
+          "type": "other",
           "start": "2026-11-29T12:00:00-07:00",
           "end": "2026-11-29T13:15:00-07:00",
-          "label": "Public Skating",
-          "notes": "Public Skating",
-          "color": "#10B981",
-          "type_display": "Public / Family"
+          "label": "Sportsples skating times",
+          "notes": "Sportsples skating times",
+          "color": "#64748B",
+          "type_display": "Other"
         },
         {
           "type": "games",
           "start": "2026-11-29T13:30:00-07:00",
           "end": "2026-11-29T15:30:00-07:00",
           "label": "U13A vs New  Sarepta",
-          "notes": "OMHA November 2026 - U13A vs New  Sarepta",
+          "notes": "OMHA November 2026 inv - U13A vs New  Sarepta",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -592,7 +592,7 @@
           "start": "2026-11-29T15:45:00-07:00",
           "end": "2026-11-29T17:45:00-07:00",
           "label": "U13C vs Sylvan Lake",
-          "notes": "OMHA November 2026 - U13C vs Sylvan Lake",
+          "notes": "OMHA November 2026 inv - U13C vs Sylvan Lake",
           "color": "#EF4444",
           "type_display": "Games"
         },
@@ -618,8 +618,8 @@
           "type": "other",
           "start": "2026-11-30T06:45:00-07:00",
           "end": "2026-11-30T07:45:00-07:00",
-          "label": "Grizzlys Breakfast Club 2026/2027",
-          "notes": "Grizzlys Breakfast Club 2026/2027",
+          "label": "Grizzlys Breakfast Club Nov 2026 inv",
+          "notes": "Grizzlys Breakfast Club Nov 2026 inv",
           "color": "#64748B",
           "type_display": "Other"
         },
@@ -664,7 +664,7 @@
           "start": "2026-11-30T15:45:00-07:00",
           "end": "2026-11-30T16:45:00-07:00",
           "label": "CanSkate Rooms 3 & 4, STAR Room 5",
-          "notes": "Olds Figure Skating Club 2026/27 - CanSkate Rooms 3 & 4, STAR Room 5",
+          "notes": "Olds Figure Skating Club Nov 2026 inv - CanSkate Rooms 3 & 4, STAR Room 5",
           "color": "#06B6D4",
           "type_display": "Skating Club / Programs"
         },
@@ -673,7 +673,7 @@
           "start": "2026-11-30T17:00:00-07:00",
           "end": "2026-11-30T19:45:00-07:00",
           "label": "STAR, Room 5",
-          "notes": "Olds Figure Skating Club 2026/27 - STAR, Room 5",
+          "notes": "Olds Figure Skating Club Nov 2026 inv - STAR, Room 5",
           "color": "#06B6D4",
           "type_display": "Skating Club / Programs"
         },
@@ -682,7 +682,7 @@
           "start": "2026-11-30T20:00:00-07:00",
           "end": "2026-11-30T21:00:00-07:00",
           "label": "U15C",
-          "notes": "OMHA November 2026 - U15C",
+          "notes": "OMHA November 2026 inv - U15C",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -691,7 +691,7 @@
           "start": "2026-11-30T21:15:00-07:00",
           "end": "2026-11-30T22:15:00-07:00",
           "label": "U18B",
-          "notes": "OMHA November 2026 - U18B",
+          "notes": "OMHA November 2026 inv - U18B",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -723,20 +723,20 @@
           "type_display": "Other"
         },
         {
-          "type": "public",
+          "type": "other",
           "start": "2026-12-01T12:15:00-07:00",
           "end": "2026-12-01T13:15:00-07:00",
-          "label": "Public Skating",
-          "notes": "Public Skating",
-          "color": "#10B981",
-          "type_display": "Public / Family"
+          "label": "Sportsples skating times",
+          "notes": "Sportsples skating times",
+          "color": "#64748B",
+          "type_display": "Other"
         },
         {
           "type": "other",
           "start": "2026-12-01T13:30:00-07:00",
           "end": "2026-12-01T14:30:00-07:00",
-          "label": "Grizzlys Academy",
-          "notes": "Grizzlys Academy",
+          "label": "Grizzlys Academy Dec 2026",
+          "notes": "Grizzlys Academy Dec 2026",
           "color": "#64748B",
           "type_display": "Other"
         },
@@ -867,20 +867,20 @@
           "type_display": "Other"
         },
         {
-          "type": "public",
+          "type": "other",
           "start": "2026-12-03T12:15:00-07:00",
           "end": "2026-12-03T13:15:00-07:00",
-          "label": "Public Skating",
-          "notes": "Public Skating",
-          "color": "#10B981",
-          "type_display": "Public / Family"
+          "label": "Sportsples skating times",
+          "notes": "Sportsples skating times",
+          "color": "#64748B",
+          "type_display": "Other"
         },
         {
           "type": "other",
           "start": "2026-12-03T13:30:00-07:00",
           "end": "2026-12-03T14:30:00-07:00",
-          "label": "Grizzlys Academy",
-          "notes": "Grizzlys Academy",
+          "label": "Grizzlys Academy Dec 2026",
+          "notes": "Grizzlys Academy Dec 2026",
           "color": "#64748B",
           "type_display": "Other"
         },

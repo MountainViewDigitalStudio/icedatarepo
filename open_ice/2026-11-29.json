@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-07T09:18:35.350226Z",
+  "generated_at": "2026-12-14T09:22:17.427685Z",
   "facility": {
     "id": "open-ice",
     "name": "Open Ice (Public & Shinny)"
@@ -11,18 +11,6 @@
   },
   "view": "open_ice",
   "slots": [
-    {
-      "facility_id": "olds-sportsplex",
-      "facility_name": "Olds Sportsplex",
-      "city": null,
-      "type": "public",
-      "start": "2026-11-29T12:00:00-07:00",
-      "end": "2026-11-29T13:15:00-07:00",
-      "label": "Public Skating",
-      "notes": "Public Skating",
-      "color": "#10B981",
-      "type_display": "Public / Family"
-    },
     {
       "facility_id": "kurt-browning-arena",
       "facility_name": "Kurt Browning Arena",
@@ -52,18 +40,6 @@
       "facility_id": "olds-sportsplex",
       "facility_name": "Olds Sportsplex",
       "city": null,
-      "type": "public",
-      "start": "2026-12-01T12:15:00-07:00",
-      "end": "2026-12-01T13:15:00-07:00",
-      "label": "Public Skating",
-      "notes": "Public Skating",
-      "color": "#10B981",
-      "type_display": "Public / Family"
-    },
-    {
-      "facility_id": "olds-sportsplex",
-      "facility_name": "Olds Sportsplex",
-      "city": null,
       "type": "shinny",
       "start": "2026-12-02T12:00:00-07:00",
       "end": "2026-12-02T13:00:00-07:00",
@@ -71,18 +47,6 @@
       "notes": "Sticks and Pucks 2026/2027",
       "color": "#3B82F6",
       "type_display": "Shinny / Stick & Puck"
-    },
-    {
-      "facility_id": "olds-sportsplex",
-      "facility_name": "Olds Sportsplex",
-      "city": null,
-      "type": "public",
-      "start": "2026-12-03T12:15:00-07:00",
-      "end": "2026-12-03T13:15:00-07:00",
-      "label": "Public Skating",
-      "notes": "Public Skating",
-      "color": "#10B981",
-      "type_display": "Public / Family"
     },
     {
       "facility_id": "olds-sportsplex",

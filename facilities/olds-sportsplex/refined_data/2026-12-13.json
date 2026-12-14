@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-07T09:18:35.253884Z",
+  "generated_at": "2026-12-14T09:22:17.343665Z",
   "facility": {
     "id": "olds-sportsplex",
     "name": "Olds Sportsplex",
@@ -52,13 +52,13 @@
           "type_display": "Games"
         },
         {
-          "type": "games",
-          "start": "2026-12-13T16:30:00-07:00",
-          "end": "2026-12-13T18:45:00-07:00",
-          "label": "U18B vs Siksika18",
-          "notes": "OMHA Dec 2026 - U18B vs Siksika18",
-          "color": "#EF4444",
-          "type_display": "Games"
+          "type": "practice",
+          "start": "2026-12-13T16:15:00-07:00",
+          "end": "2026-12-13T17:30:00-07:00",
+          "label": "U7 Black,Crossfield White,  & U7 Yellow,Crossfield Black",
+          "notes": "OMHA Dec 2026 - U7 Black,Crossfield White,  & U7 Yellow,Crossfield Black",
+          "color": "#8B5CF6",
+          "type_display": "Practice / Other"
         },
         {
           "type": "games",
@@ -192,15 +192,6 @@
           "end": "2026-12-15T22:00:00-07:00",
           "label": "U18A",
           "notes": "OMHA Dec 2026 - U18A",
-          "color": "#8B5CF6",
-          "type_display": "Practice / Other"
-        },
-        {
-          "type": "practice",
-          "start": "2026-12-16T06:15:00-07:00",
-          "end": "2026-12-16T07:30:00-07:00",
-          "label": "Broncos Hockey 2026/2027 Practices",
-          "notes": "Broncos Hockey 2026/2027 Practices",
           "color": "#8B5CF6",
           "type_display": "Practice / Other"
         },
@@ -489,13 +480,13 @@
           "type_display": "Games"
         },
         {
-          "type": "games",
+          "type": "other",
           "start": "2026-12-13T16:45:00-07:00",
           "end": "2026-12-13T17:45:00-07:00",
-          "label": "U7 Black vs Crossfield White U7 Red vs Crossfield Black",
-          "notes": "OMHA Dec 2026 - U7 Black vs Crossfield White U7 Red vs Crossfield Black",
-          "color": "#EF4444",
-          "type_display": "Games"
+          "label": "OMHA",
+          "notes": "OMHA Dec 2026 - OMHA",
+          "color": "#64748B",
+          "type_display": "Other"
         },
         {
           "type": "other",
@@ -597,20 +588,20 @@
           "type_display": "Practice / Other"
         },
         {
-          "type": "public",
+          "type": "other",
           "start": "2026-12-15T12:00:00-07:00",
           "end": "2026-12-15T13:00:00-07:00",
-          "label": "Public Skating",
-          "notes": "Public Skating",
-          "color": "#10B981",
-          "type_display": "Public / Family"
+          "label": "Sportsples skating times",
+          "notes": "Sportsples skating times",
+          "color": "#64748B",
+          "type_display": "Other"
         },
         {
           "type": "other",
           "start": "2026-12-15T13:30:00-07:00",
           "end": "2026-12-15T14:30:00-07:00",
-          "label": "Grizzlys Academy",
-          "notes": "Grizzlys Academy",
+          "label": "Grizzlys Academy Dec 2026",
+          "notes": "Grizzlys Academy Dec 2026",
           "color": "#64748B",
           "type_display": "Other"
         },
@@ -723,20 +714,20 @@
           "type_display": "Practice / Other"
         },
         {
-          "type": "public",
+          "type": "other",
           "start": "2026-12-17T12:00:00-07:00",
           "end": "2026-12-17T13:00:00-07:00",
-          "label": "Public Skating",
-          "notes": "Public Skating",
-          "color": "#10B981",
-          "type_display": "Public / Family"
+          "label": "Sportsples skating times",
+          "notes": "Sportsples skating times",
+          "color": "#64748B",
+          "type_display": "Other"
         },
         {
           "type": "other",
           "start": "2026-12-17T13:30:00-07:00",
           "end": "2026-12-17T14:30:00-07:00",
-          "label": "Grizzlys Academy",
-          "notes": "Grizzlys Academy",
+          "label": "Grizzlys Academy Dec 2026",
+          "notes": "Grizzlys Academy Dec 2026",
           "color": "#64748B",
           "type_display": "Other"
         },
@@ -789,8 +780,8 @@
           "type": "other",
           "start": "2026-12-18T08:00:00-07:00",
           "end": "2026-12-18T11:45:00-07:00",
-          "label": "Cascie",
-          "notes": "Cascie",
+          "label": "Cascie PD",
+          "notes": "Cascie PD",
           "color": "#64748B",
           "type_display": "Other"
         },

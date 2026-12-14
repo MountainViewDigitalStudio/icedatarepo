@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-14T09:22:17.300074Z",
+  "facility": {
+    "id": "sundre-arena",
+    "name": "Sundre Arena"
+  },
+  "week": {
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-02"
+  },
+  "slots": []
+}

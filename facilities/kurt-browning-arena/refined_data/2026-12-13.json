@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-07T09:18:35.288631Z",
+  "generated_at": "2026-12-14T09:22:17.376330Z",
   "facility": {
     "id": "kurt-browning-arena",
     "name": "Kurt Browning Arena",
@@ -58,7 +58,7 @@
     },
     {
       "start": "2026-12-13T15:30:00-07:00",
-      "end": "2026-12-13T15:35:00-07:00",
+      "end": "2026-12-13T15:45:00-07:00",
       "type": "games",
       "label": "Maintenance",
       "notes": "U18 Games & Tournaments - Flood",
@@ -93,6 +93,15 @@
       "type_display": "Games"
     },
     {
+      "start": "2026-12-14T08:30:00-07:00",
+      "end": "2026-12-14T15:00:00-07:00",
+      "type": "other",
+      "label": "School Curling",
+      "notes": "School Curling",
+      "color": "#64748B",
+      "type_display": "Other"
+    },
+    {
       "start": "2026-12-14T15:30:00-07:00",
       "end": "2026-12-14T21:00:00-07:00",
       "type": "practice",
@@ -118,15 +127,6 @@
       "notes": "Minor Hockey Practices - U9 Practice",
       "color": "#8B5CF6",
       "type_display": "Practice / Other"
-    },
-    {
-      "start": "2026-12-14T17:00:00-07:00",
-      "end": "2026-12-14T20:00:00-07:00",
-      "type": "other",
-      "label": "Monthly Meeting Ag Board 2026 - Ag Society Meeting",
-      "notes": "Monthly Meeting Ag Board 2026 - Ag Society Meeting",
-      "color": "#64748B",
-      "type_display": "Other"
     },
     {
       "start": "2026-12-14T17:45:00-07:00",
@@ -190,6 +190,15 @@
       "notes": "Minor Hockey Practices - FLOOD",
       "color": "#8B5CF6",
       "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-15T08:30:00-07:00",
+      "end": "2026-12-15T15:00:00-07:00",
+      "type": "other",
+      "label": "School Curling",
+      "notes": "School Curling",
+      "color": "#64748B",
+      "type_display": "Other"
     },
     {
       "start": "2026-12-15T12:00:00-07:00",
@@ -273,6 +282,15 @@
       "type_display": "Practice / Other"
     },
     {
+      "start": "2026-12-16T08:30:00-07:00",
+      "end": "2026-12-16T15:00:00-07:00",
+      "type": "other",
+      "label": "School Curling",
+      "notes": "School Curling",
+      "color": "#64748B",
+      "type_display": "Other"
+    },
+    {
       "start": "2026-12-16T15:00:00-07:00",
       "end": "2026-12-16T21:00:00-07:00",
       "type": "other",
@@ -345,6 +363,15 @@
       "type_display": "Practice / Other"
     },
     {
+      "start": "2026-12-16T20:00:00-07:00",
+      "end": "2026-12-16T22:00:00-07:00",
+      "type": "practice",
+      "label": "Hockey - Minor Hockey Meeting",
+      "notes": "Minor Hockey Meeting",
+      "color": "#8B5CF6",
+      "type_display": "Practice / Other"
+    },
+    {
       "start": "2026-12-16T20:15:00-07:00",
       "end": "2026-12-16T21:30:00-07:00",
       "type": "games",
@@ -352,6 +379,15 @@
       "notes": "Good Timers Adult League",
       "color": "#EF4444",
       "type_display": "Games"
+    },
+    {
+      "start": "2026-12-17T08:30:00-07:00",
+      "end": "2026-12-17T15:00:00-07:00",
+      "type": "other",
+      "label": "School Curling",
+      "notes": "School Curling",
+      "color": "#64748B",
+      "type_display": "Other"
     },
     {
       "start": "2026-12-17T21:15:00-07:00",
@@ -370,6 +406,15 @@
       "notes": "Skills and Drills - Skills and Drills",
       "color": "#8B5CF6",
       "type_display": "Practice / Other"
+    },
+    {
+      "start": "2026-12-18T08:30:00-07:00",
+      "end": "2026-12-18T15:00:00-07:00",
+      "type": "other",
+      "label": "School Curling",
+      "notes": "School Curling",
+      "color": "#64748B",
+      "type_display": "Other"
     },
     {
       "start": "2026-12-18T17:00:00-07:00",
